@@ -1,0 +1,23 @@
+{
+  "TEN_DU_AN": "thiepbyhan-hoanglong",
+  "HO_TEN": "Hoàng Long",
+  "TEN_GOI": "Long",
+  "SDT": "0395 792 241",
+  "GIO": "15:00",
+  "NGAY": "14/02/2027",
+  "THU": "Chủ Nhật",
+  "TRUONG": "THCS Tiến Thịnh",
+  "TINH": "",
+  "DIA_CHI": "Trường THCS Tiến Thịnh",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20THCS%20Ti%E1%BA%BFn%20Th%E1%BB%8Bnh",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzEZ4oFMKgeo_28g2CcnVcGMmiPKfdxARDlLKU5LUj90suV6g0Ktmc0FGcNIM6z1rUh/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyCn3d2jIUPheLVyfIlkV4zAy4gMXQZ5s38",
+    "authDomain": "thiepbyhan-hoanglong.firebaseapp.com",
+    "projectId": "thiepbyhan-hoanglong",
+    "storageBucket": "thiepbyhan-hoanglong.firebasestorage.app",
+    "messagingSenderId": "975290504636",
+    "appId": "1:975290504636:web:52581fe9b9541ecbab47b9"
+  },
+  "BANG_CHU": "Tiến Thịnh"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "thiepbyhan-hoanglong",
+  "web": "https://thiepbyhan-hoanglong.web.app",
+  "daDeploy": true,
+  "sheet": "https://docs.google.com/spreadsheets/d/1tiTWj6haftoDDBw3bxqmH_8DD7R2NGmkbPG4H4QiRJ8/edit",
+  "script": "https://script.google.com/d/1AalDn6XGpuXltzXsbHf35uMGN7rn35Q85y6KjIKTQaaLwZOk6iDleeWw/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzEZ4oFMKgeo_28g2CcnVcGMmiPKfdxARDlLKU5LUj90suV6g0Ktmc0FGcNIM6z1rUh/exec",
+  "firebase": "https://console.firebase.google.com/project/thiepbyhan-hoanglong",
+  "file": "output/thiepbyhan-hoanglong/public/index.html",
+  "luc": "12:13:53 20/12/2026"
+}

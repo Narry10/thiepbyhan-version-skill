@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-haanh",
+  "HO_TEN": "Nguyễn Hà Anh",
+  "TEN_GOI": "Hà Anh",
+  "SDT": "0908139038",
+  "GIO": "09:30 - 11:00",
+  "NGAY": "31/01/2027",
+  "THU": "",
+  "TRUONG": "Trường THPT Đinh Tiên Hoàng",
+  "DIA_CHI": "16/15/2 Xô Viết Nghệ Tĩnh, Phường Vũng Tàu",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20THPT%20%C4%90inh%20Ti%C3%AAn%20Ho%C3%A0ng%2C%2016%2F15%2F2%20X%C3%B4%20Vi%E1%BA%BFt%20Ngh%E1%BB%87%20T%C4%A9nh%2C%20Ph%C6%B0%E1%BB%9Dng%20V%C5%A9ng%20T%C3%A0u",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbwVNQqfgWnFY34XBlpOtvxRXYswAavx2WPzabH3qwE3AB6PvDAXmF8pT4dGEs9FLfaN/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyBWD0pLg_H7zAfeEThk44fwY2BvzVKoLDY",
+    "authDomain": "thiepbyhan-haanh.firebaseapp.com",
+    "projectId": "thiepbyhan-haanh",
+    "storageBucket": "thiepbyhan-haanh.firebasestorage.app",
+    "messagingSenderId": "272771843615",
+    "appId": "1:272771843615:web:049ddab41a5c4a926e372a"
+  }
+}

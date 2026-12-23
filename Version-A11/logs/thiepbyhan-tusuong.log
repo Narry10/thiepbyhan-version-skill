@@ -1,0 +1,80 @@
+=== 2026-12-20 23:26:32  thiepbyhan-tusuong ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-tusuong ...
+Created new document: https://drive.google.com/open?id=1sgttJXUex8UAtnzR_U-k5Yd5ENJow7lLe-2DFha1tgg
+Created new script: https://script.google.com/d/1p9aWzxJgS35EFprbJo4q94BWByeEwVzYEQx8tr9t12gLvWIQCLSxYDT_/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 11:26:56 PM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A11\sheets\thiepbyhan-tusuong/log.json
+Open https://script.google.com/d/1p9aWzxJgS35EFprbJo4q94BWByeEwVzYEQx8tr9t12gLvWIQCLSxYDT_/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbyd5aKmuq5b3WJfdCvw_oVInxY2m_b8JJO7Yor8hKBZV5MSPW9LmBLwD5gboCy_FaTYQw/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-tusuong/public/index.html
+Ngày: Chủ Nhật, 27/12/2026
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-tusuong
+Deploy ...
+Tạo project Cloudflare Pages thiepbyhan-tusuong ...
+
+ ⛅️ wrangler 4.176.0
+────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+✨ Successfully created the 'thiepbyhan-tusuong' project. It will be available at https://thiepbyhan-tusuong.pages.dev/ once you create your first deployment.
+To deploy a folder of assets, run 'wrangler pages deploy [directory]'.
+Notice to agents: this project was created directly on Cloudflare Pages because --force was set, bypassing delegation to Cloudflare Workers. This is the only time you need --force: this project now exists, so subsequent commands will run directly against Cloudflare Pages and will not be delegated to Cloudflare Workers. Do not pass --force on future commands.
+
+ ⛅️ wrangler 4.176.0
+────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+Uploading... (0/1)
+Uploading... (1/1)
+✨ Success! Uploaded 1 files (2.75 sec)
+
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://c36e3edf.thiepbyhan-tusuong.pages.dev
+
+Link thiệp: https://thiepbyhan-tusuong.pages.dev
+
+{
+  "name": "thiepbyhan-tusuong",
+  "web": "https://thiepbyhan-tusuong.pages.dev",
+  "daDeploy": true,
+  "sheet": "https://docs.google.com/spreadsheets/d/1sgttJXUex8UAtnzR_U-k5Yd5ENJow7lLe-2DFha1tgg/edit",
+  "script": "https://script.google.com/d/1p9aWzxJgS35EFprbJo4q94BWByeEwVzYEQx8tr9t12gLvWIQCLSxYDT_/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbyd5aKmuq5b3WJfdCvw_oVInxY2m_b8JJO7Yor8hKBZV5MSPW9LmBLwD5gboCy_FaTYQw/exec",
+  "file": "output/thiepbyhan-tusuong/public/index.html",
+  "luc": "23:27:25 20/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

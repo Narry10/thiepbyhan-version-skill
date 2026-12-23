@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-minhhanh",
+  "HO_TEN": "Đào Phan Minh Hạnh",
+  "TEN_GOI": "Minh Hạnh",
+  "SDT": "0902805440",
+  "GIO": "08:00 - 11:00",
+  "NGAY": "23/01/2027",
+  "THU": "",
+  "TRUONG": "Trường Đại học Hoa Sen",
+  "DIA_CHI": "Cơ sở Thành Thái, 7/1 Thành Thái, Phường Diên Hồng, TP. Hồ Chí Minh",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BA%A1i%20h%E1%BB%8Dc%20Hoa%20Sen%2C%207%2F1%20Th%C3%A0nh%20Th%C3%A1i%2C%20Ph%C6%B0%E1%BB%9Dng%20Di%C3%AAn%20H%E1%BB%93ng%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbxbDMqEfOcOKiI6AuKCL0qIh0skJBjcKRRHYgWCY3wI3loHS6rzvGAeLwGcEe3E8YXF7w/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyBAmrvAFESjEUN_S2dMcliCsONf9bbpQ7E",
+    "authDomain": "thiepbyhan-minhhanh.firebaseapp.com",
+    "projectId": "thiepbyhan-minhhanh",
+    "storageBucket": "thiepbyhan-minhhanh.firebasestorage.app",
+    "messagingSenderId": "675220930139",
+    "appId": "1:675220930139:web:882597cc169e9e43b7c97e"
+  }
+}

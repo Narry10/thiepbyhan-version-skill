@@ -1,0 +1,18 @@
+=== 2026-12-20 16:17:37  thiepbyhan-lehoangkhanhlinh ===
+[1/4] Kiểm tra config
+[2/4] Firebase
+- Preparing the list of your Firebase projects
+✔ Preparing the list of your Firebase projects
+Tạo project thiepbyhan-lehoangkhanhlinh ...
+- Creating Google Cloud Platform project
+✖ Creating Google Cloud Platform project
+
+[1m[31mError:[39m[22m Failed to create project because there is already a project with ID [1mthiepbyhan-lehoangkhanhlinh[22m. Please try again with a unique project ID.
+
+Không tạo được project (xem firebase-debug.log). Thường do ID đã có người dùng hoặc hết lượt tạo project.
+Nếu project đã hiện trong Google Cloud nhưng chưa có Firebase, chạy: firebase projects:addfirebase thiepbyhan-lehoangkhanhlinh
+rồi chạy lại script này.
+
+
+Lỗi ở bước Firebase
+

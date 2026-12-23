@@ -1,0 +1,65 @@
+=== 2026-12-20 15:53:03  thiepbyhan-haanh ===
+[1/4] Kiểm tra config
+[2/4] Firebase
+- Preparing the list of your Firebase projects
+✔ Preparing the list of your Firebase projects
+Tạo project thiepbyhan-haanh ...
+- Creating Google Cloud Platform project
+✔ Creating Google Cloud Platform project
+- Adding Firebase resources to Google Cloud Platform project
+✔ Adding Firebase resources to Google Cloud Platform project
+
+=== Your Firebase project is ready! ===
+
+Project information:
+   - Project ID: [1mthiepbyhan-haanh[22m
+   - Project Name: [1mthiepbyhan-haanh[22m
+
+Firebase console is available at
+https://console.firebase.google.com/project/[1mthiepbyhan-haanh[22m/overview
+- Preparing the list of your Firebase WEB apps
+✔ Preparing the list of your Firebase WEB apps
+Tạo web app ...
+- Creating your Web app
+✔ Creating your Web app
+- Downloading configuration data of your Firebase WEB app
+✔ Downloading configuration data of your Firebase WEB app
+Đã xuất output-firebase/thiepbyhan-haanh.json
+Chưa có measurementId: muốn xem Analytics thì bật trong Console (Project settings > Integrations > Google Analytics) rồi chạy lại script này.
+Xong Firebase: thiepbyhan-haanh
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-haanh ...
+Created new document: https://drive.google.com/open?id=1qrXupJ6wdrCHmGkz_J93Um9kwD2bFOBqk9gNjNoj1NM
+Created new script: https://script.google.com/d/14Jj6qwoPzXCz2Cow2kV4YShU92UTYBkZuaPTYRvJXKD_tgfYWmegEdqd/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 3:54:26 PM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A11\sheets\thiepbyhan-haanh/log.json
+Open https://script.google.com/d/14Jj6qwoPzXCz2Cow2kV4YShU92UTYBkZuaPTYRvJXKD_tgfYWmegEdqd/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbwVNQqfgWnFY34XBlpOtvxRXYswAavx2WPzabH3qwE3AB6PvDAXmF8pT4dGEs9FLfaN/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã thay nhạc riêng
+Đã tạo output/thiepbyhan-haanh/public/index.html
+Ngày: Chủ Nhật, 31/01/2027
+Deploy: cd "D:/Thiepbyhan/Version-A11/output/thiepbyhan-haanh" && firebase deploy --only hosting
+
+{
+  "name": "thiepbyhan-haanh",
+  "web": "https://thiepbyhan-haanh.web.app",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1qrXupJ6wdrCHmGkz_J93Um9kwD2bFOBqk9gNjNoj1NM/edit",
+  "script": "https://script.google.com/d/14Jj6qwoPzXCz2Cow2kV4YShU92UTYBkZuaPTYRvJXKD_tgfYWmegEdqd/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbwVNQqfgWnFY34XBlpOtvxRXYswAavx2WPzabH3qwE3AB6PvDAXmF8pT4dGEs9FLfaN/exec",
+  "firebase": "https://console.firebase.google.com/project/thiepbyhan-haanh",
+  "file": "output/thiepbyhan-haanh/public/index.html",
+  "luc": "15:54:37 20/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

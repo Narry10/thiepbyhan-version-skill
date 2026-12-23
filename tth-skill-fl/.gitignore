@@ -1,0 +1,14 @@
+**/output/
+**/output-firebase/
+**/sheets/
+**/khach/
+**/.wrangler/
+**/.firebase/
+**/.clasp*.json
+**/*.log
+logs/
+settings.local.json
+preview/
+Version-Normal/*/
+!Version-Normal/scripts/
+!Version-Normal/demo-normal/

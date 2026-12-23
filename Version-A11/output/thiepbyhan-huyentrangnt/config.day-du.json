@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-huyentrangnt",
+  "HO_TEN": "Huyền Trang",
+  "TEN_GOI": "Huyền Trang",
+  "SDT": "0942163371",
+  "GIO": "10:45 - 11:30",
+  "NGAY": "10/02/2027",
+  "THU": "",
+  "TRUONG": "Trường THPT Nam Trực",
+  "DIA_CHI": "Nam Trực, Ninh Bình",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20THPT%20Nam%20Tr%E1%BB%B1c%2C%20Nam%20Tr%E1%BB%B1c%2C%20Ninh%20B%C3%ACnh",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycby0k7Bg2bWqdqPsobHxc3cCeQNBCemQqq1-1hu_uQfJ7NuMS2ps5-LyJaPzMzZYNa_eFw/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyB_o75omF2hgw1yy44N8kYfmtcH9M2XUX8",
+    "authDomain": "thiepbyhan-huyentrangnt.firebaseapp.com",
+    "projectId": "thiepbyhan-huyentrangnt",
+    "storageBucket": "thiepbyhan-huyentrangnt.firebasestorage.app",
+    "messagingSenderId": "529031937553",
+    "appId": "1:529031937553:web:bb15ba0480004dc0c67bb0"
+  }
+}

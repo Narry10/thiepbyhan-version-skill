@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-kieuoanh",
+  "HO_TEN": "Phạm Kiều Oanh",
+  "TEN_GOI": "Kiều Oanh",
+  "SDT": "0941231038",
+  "GIO": "08:30 - 10:30",
+  "NGAY": "02/01/2027",
+  "THU": "",
+  "TRUONG": "Trường THPT Lê Hồng Phong",
+  "DIA_CHI": "Trường THPT Lê Hồng Phong",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20THPT%20L%C3%AA%20H%E1%BB%93ng%20Phong",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbwH4McbBxPMA0tWnMo4o0FReWHsbP-sbJvMS3Xl4A5LKOVCk7gHPq1Kl9UbxwPgLoJl-Q/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyB8U-ZPIlGEeWFWIJRO3jBPACmqb246IIM",
+    "authDomain": "thiepbyhan-kieuoanh.firebaseapp.com",
+    "projectId": "thiepbyhan-kieuoanh",
+    "storageBucket": "thiepbyhan-kieuoanh.firebasestorage.app",
+    "messagingSenderId": "1024817588244",
+    "appId": "1:1024817588244:web:486ac522b34298b9345f01"
+  }
+}

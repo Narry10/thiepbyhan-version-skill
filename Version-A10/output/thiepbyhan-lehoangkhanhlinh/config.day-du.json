@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-lehoangkhanhlinh",
+  "HO_TEN": "Lê Hoàng Khánh Linh",
+  "TEN_GOI": "Khánh Linh",
+  "SDT": "0386652949",
+  "GIO": "15:30 - 18:00",
+  "NGAY": "27/12/2026",
+  "THU": "",
+  "TRUONG": "Trường ĐH Giao thông Vận tải TP.HCM",
+  "DIA_CHI": "Số 2 Võ Oanh, Bình Thạnh, TP.HCM",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20%C4%90H%20Giao%20th%C3%B4ng%20V%E1%BA%ADn%20t%E1%BA%A3i%20TP.HCM%2C%20S%E1%BB%91%202%20V%C3%B5%20Oanh%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20TP.HCM",
+  "SHEET_URL": "https://script.google.com/macros/s/x/exec",
+  "FIREBASE": {
+    "apiKey": "x",
+    "authDomain": "x",
+    "projectId": "x",
+    "storageBucket": "x",
+    "messagingSenderId": "x",
+    "appId": "x"
+  }
+}

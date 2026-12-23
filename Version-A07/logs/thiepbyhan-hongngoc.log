@@ -1,0 +1,47 @@
+=== 2026-12-22 14:49:23  thiepbyhan-hongngoc ===
+[1/4] Kiểm tra config
+Đã tách nền khach/thiepbyhan-hongngoc/anh3.png -> khach/thiepbyhan-hongngoc/anh3-da-tach.webp
+  Mở khach/thiepbyhan-hongngoc/anh3-da-tach.webp.preview.png để xem viền. Chưa đẹp thì chạy scripts/tach-nen.py với --keep/--drop.
+Ảnh oval: khach/thiepbyhan-hongngoc/anh1.png
+Ảnh phong bì: khach/thiepbyhan-hongngoc/anh2.png
+Ảnh người tách nền: có
+Giờ hẹn theo query: A01=9h30, A02=10h, A03=10h30, A04=11h, A05=11h30, A06=12h
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-hongngoc ...
+Created new document: https://drive.google.com/open?id=1gRQdxZkN4oiFnaLTx6Eqn9jRp5-PMys1UX2DgaOqY1w
+Created new script: https://script.google.com/d/1UxBWkhAJaNlM2hsl1LVCJbo8HK69A9BEipiMne3_yHAUy_tmU7Zx7cRz/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 2:50:49 PM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A07\sheets\thiepbyhan-hongngoc/log.json
+Open https://script.google.com/d/1UxBWkhAJaNlM2hsl1LVCJbo8HK69A9BEipiMne3_yHAUy_tmU7Zx7cRz/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbw8GOGmOVpYleYLeKoaSERSUDlqgHV37BOxxVx-CIWpeAyULDX6TaYNvUIaF-scBa-DoQ/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Ảnh oval: khach/thiepbyhan-hongngoc/anh1.png
+Ảnh phong bì: khach/thiepbyhan-hongngoc/anh2.png
+Ảnh người tách nền: có
+Giờ hẹn theo query: A01=9h30, A02=10h, A03=10h30, A04=11h, A05=11h30, A06=12h
+Đã tạo output/thiepbyhan-hongngoc/public/index.html (1.36 MB)
+Ngày: Thứ Bảy, 02/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-hongngoc
+
+{
+  "name": "thiepbyhan-hongngoc",
+  "web": "https://thiepbyhan-hongngoc.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1gRQdxZkN4oiFnaLTx6Eqn9jRp5-PMys1UX2DgaOqY1w/edit",
+  "script": "https://script.google.com/d/1UxBWkhAJaNlM2hsl1LVCJbo8HK69A9BEipiMne3_yHAUy_tmU7Zx7cRz/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbw8GOGmOVpYleYLeKoaSERSUDlqgHV37BOxxVx-CIWpeAyULDX6TaYNvUIaF-scBa-DoQ/exec",
+  "file": "output/thiepbyhan-hongngoc/public/index.html",
+  "luc": "14:51:05 22/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

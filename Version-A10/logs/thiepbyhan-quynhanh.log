@@ -1,0 +1,64 @@
+=== 2026-12-20 14:27:53  thiepbyhan-quynhanh ===
+[1/4] Kiểm tra config
+[2/4] Firebase
+- Preparing the list of your Firebase projects
+✔ Preparing the list of your Firebase projects
+Tạo project thiepbyhan-quynhanh ...
+- Creating Google Cloud Platform project
+✔ Creating Google Cloud Platform project
+- Adding Firebase resources to Google Cloud Platform project
+✔ Adding Firebase resources to Google Cloud Platform project
+
+=== Your Firebase project is ready! ===
+
+Project information:
+   - Project ID: [1mthiepbyhan-quynhanh[22m
+   - Project Name: [1mthiepbyhan-quynhanh[22m
+
+Firebase console is available at
+https://console.firebase.google.com/project/[1mthiepbyhan-quynhanh[22m/overview
+- Preparing the list of your Firebase WEB apps
+✔ Preparing the list of your Firebase WEB apps
+Tạo web app ...
+- Creating your Web app
+✔ Creating your Web app
+- Downloading configuration data of your Firebase WEB app
+✔ Downloading configuration data of your Firebase WEB app
+Đã xuất output-firebase/thiepbyhan-quynhanh.json
+Chưa có measurementId: muốn xem Analytics thì bật trong Console (Project settings > Integrations > Google Analytics) rồi chạy lại script này.
+Xong Firebase: thiepbyhan-quynhanh
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-quynhanh ...
+Created new document: https://drive.google.com/open?id=1stx9jQGKfPbkgPumZXh7_VC211dc635cD5RjqXlTcT0
+Created new script: https://script.google.com/d/1KcNQvqvqD7txYciyoCy4pl4Cdd6UYvmEsPwqpW58d_BOxZj3jXt88zHc/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 2:29:12 PM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A10\sheets\thiepbyhan-quynhanh/log.json
+Open https://script.google.com/d/1KcNQvqvqD7txYciyoCy4pl4Cdd6UYvmEsPwqpW58d_BOxZj3jXt88zHc/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbxjBQYWmKxfS4ZJjYlxOWXWzU1ZIbLbVXSPTeZ_HojH5lryx4y511e-A9qSH9E1T5pc2Q/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-quynhanh/public/index.html
+Ngày: Chủ Nhật, 31/01/2027
+Deploy: cd "D:/Thiepbyhan/Version-A10/output/thiepbyhan-quynhanh" && firebase deploy --only hosting
+
+{
+  "name": "thiepbyhan-quynhanh",
+  "web": "https://thiepbyhan-quynhanh.web.app",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1stx9jQGKfPbkgPumZXh7_VC211dc635cD5RjqXlTcT0/edit",
+  "script": "https://script.google.com/d/1KcNQvqvqD7txYciyoCy4pl4Cdd6UYvmEsPwqpW58d_BOxZj3jXt88zHc/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbxjBQYWmKxfS4ZJjYlxOWXWzU1ZIbLbVXSPTeZ_HojH5lryx4y511e-A9qSH9E1T5pc2Q/exec",
+  "firebase": "https://console.firebase.google.com/project/thiepbyhan-quynhanh",
+  "file": "output/thiepbyhan-quynhanh/public/index.html",
+  "luc": "14:29:33 20/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

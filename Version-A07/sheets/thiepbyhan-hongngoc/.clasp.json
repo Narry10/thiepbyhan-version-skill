@@ -1,0 +1,17 @@
+{
+  "scriptId": "1UxBWkhAJaNlM2hsl1LVCJbo8HK69A9BEipiMne3_yHAUy_tmU7Zx7cRz",
+  "rootDir": "",
+  "parentId": "1gRQdxZkN4oiFnaLTx6Eqn9jRp5-PMys1UX2DgaOqY1w",
+  "scriptExtensions": [
+    ".js",
+    ".gs"
+  ],
+  "htmlExtensions": [
+    ".html"
+  ],
+  "jsonExtensions": [
+    ".json"
+  ],
+  "filePushOrder": [],
+  "skipSubdirectories": false
+}

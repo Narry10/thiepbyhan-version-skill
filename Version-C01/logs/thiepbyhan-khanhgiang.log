@@ -1,0 +1,55 @@
+=== 2026-12-22 14:17:22  thiepbyhan-khanhgiang ===
+[1/4] Kiểm tra config
+Ảnh: khach/thiepbyhan-khanhgiang/anh.png
+Không có khach/thiepbyhan-khanhgiang/bando.* -> dùng sơ đồ mẫu
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-khanhgiang ...
+Created new document: https://drive.google.com/open?id=1MuxD_sWB5duwCSJhn67hYeLZ9tm0BML5kNQCSBAcYlg
+Created new script: https://script.google.com/d/1RNtPsL7ndZ-TCP_idH73TEMdVQdjbC5wbOul9Mqkq0S6JVW0p7fpJ5MO/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 2:18:16 PM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-C01\sheets\thiepbyhan-khanhgiang/log.json
+Open https://script.google.com/d/1RNtPsL7ndZ-TCP_idH73TEMdVQdjbC5wbOul9Mqkq0S6JVW0p7fpJ5MO/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbwZiBR2po2rEc_1UWpzMtafjfQopFCa2pXDRrgCs6crgkBE07Z_Jg6hEAj10v6K4ewkdg/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Ảnh: khach/thiepbyhan-khanhgiang/anh.png
+Không có khach/thiepbyhan-khanhgiang/bando.* -> dùng sơ đồ mẫu
+Đã thay nhạc riêng
+Đã tạo output/thiepbyhan-khanhgiang/public/index.html (2.30 MB)
+Ngày: 27/12/2026
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-khanhgiang
+Deploy ...
+Tạo project Cloudflare Pages thiepbyhan-khanhgiang ...
+✨ Successfully created the 'thiepbyhan-khanhgiang' project. It will be available at https://thiepbyhan-khanhgiang.pages.dev/ once you create your first deployment.
+To deploy a folder of assets, run 'wrangler pages deploy [directory]'.
+Notice to agents: this project was created directly on Cloudflare Pages because --force was set, bypassing delegation to Cloudflare Workers. This is the only time you need --force: this project now exists, so subsequent commands will run directly against Cloudflare Pages and will not be delegated to Cloudflare Workers. Do not pass --force on future commands.
+Uploading... (0/1)
+Uploading... (1/1)
+✨ Success! Uploaded 1 files (2.54 sec)
+
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://add93234.thiepbyhan-khanhgiang.pages.dev
+
+Link thiệp: https://thiepbyhan-khanhgiang.pages.dev
+
+{
+  "name": "thiepbyhan-khanhgiang",
+  "web": "https://thiepbyhan-khanhgiang.pages.dev",
+  "daDeploy": true,
+  "sheet": "https://docs.google.com/spreadsheets/d/1MuxD_sWB5duwCSJhn67hYeLZ9tm0BML5kNQCSBAcYlg/edit",
+  "script": "https://script.google.com/d/1RNtPsL7ndZ-TCP_idH73TEMdVQdjbC5wbOul9Mqkq0S6JVW0p7fpJ5MO/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbwZiBR2po2rEc_1UWpzMtafjfQopFCa2pXDRrgCs6crgkBE07Z_Jg6hEAj10v6K4ewkdg/exec",
+  "file": "output/thiepbyhan-khanhgiang/public/index.html",
+  "luc": "14:19:40 22/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

@@ -1,0 +1,11 @@
+{
+  "name": "thiepbyhan-ngochoai",
+  "web": "https://thiepbyhan-ngochoai.web.app",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/19D2CwQBab2deFhNOnmsCTC2oW8YJFMdTvaSR2p5Ph2o/edit",
+  "script": "https://script.google.com/d/1R_FdiG1RzqybzFAy3Evb59eP3wPK-dsnREZ4hJA2fJt-538kz_4OmDx7/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzrnwmtrY493mq3ZqkCrzvUAQFYuAbpsdQVN_x5tjxwxkJnIq-j-kr8L4W7njIjvb0WAw/exec",
+  "firebase": "https://console.firebase.google.com/project/thiepbyhan-ngochoai",
+  "file": "output/thiepbyhan-ngochoai/public/index.html",
+  "luc": "12:40:51 20/12/2026"
+}

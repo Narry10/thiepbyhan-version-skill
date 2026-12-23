@@ -1,0 +1,20 @@
+{
+  "HO_TEN": "Phạm Nguyễn Minh Ngọc",
+  "TEN_GOI": "Minh Ngọc",
+  "SDT": "0354241212",
+  "SU_KIEN": "Happy Birthday",
+  "GIO": "18:00",
+  "NGAY": "01/01/2027",
+  "THU": "Thứ Sáu",
+  "DIA_CHI": "TOWA – Japanese Cuisine & Lounge, Tầng 28, khách sạn Sedona Suites, 92–94 Nam Kỳ Khởi Nghĩa, phường Sài Gòn, Quận 1 (cũ), TP. Hồ Chí Minh",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=TOWA+Japanese+Cuisine+%26+Lounge+Sedona+Suites+92-94+Nam+Ky+Khoi+Nghia+Ho+Chi+Minh",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzrABKkkRocuFuGLuYwgH6bwXoAXT_I9xGTKona_Dau2sO7HCFGKRHD6bagd3w5wtCQYA/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyCogtKrZCXrbEYfBqTMaexSlDWbVOnsxeU",
+    "authDomain": "thiepbyhan-minhngoc.firebaseapp.com",
+    "projectId": "thiepbyhan-minhngoc",
+    "storageBucket": "thiepbyhan-minhngoc.firebasestorage.app",
+    "messagingSenderId": "172730479445",
+    "appId": "1:172730479445:web:3ce0b70dc1f2d089f875dc"
+  }
+}

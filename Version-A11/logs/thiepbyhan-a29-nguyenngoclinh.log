@@ -1,0 +1,60 @@
+=== 2026-12-20 11:51:21  thiepbyhan-a29-nguyenngoclinh ===
+[1/4] Kiểm tra config
+[2/4] Firebase
+- Preparing the list of your Firebase projects
+✔ Preparing the list of your Firebase projects
+Tạo project thiepbyhan-a29-nguyenngoclinh ...
+- Creating Google Cloud Platform project
+✔ Creating Google Cloud Platform project
+- Adding Firebase resources to Google Cloud Platform project
+✔ Adding Firebase resources to Google Cloud Platform project
+
+=== Your Firebase project is ready! ===
+
+Project information:
+   - Project ID: [1mthiepbyhan-a29-nguyenngoclinh[22m
+   - Project Name: [1mthiepbyhan-a29-nguyenngoclinh[22m
+
+Firebase console is available at
+https://console.firebase.google.com/project/[1mthiepbyhan-a29-nguyenngoclinh[22m/overview
+- Preparing the list of your Firebase WEB apps
+✔ Preparing the list of your Firebase WEB apps
+Tạo web app ...
+- Creating your Web app
+✔ Creating your Web app
+- Downloading configuration data of your Firebase WEB app
+✔ Downloading configuration data of your Firebase WEB app
+Đã xuất output-firebase/thiepbyhan-a29-nguyenngoclinh.json
+Chưa có measurementId: muốn xem Analytics thì bật trong Console (Project settings > Integrations > Google Analytics) rồi chạy lại script này.
+Xong Firebase: thiepbyhan-a29-nguyenngoclinh
+[3/4] Google Sheet
+Pushed 2 files at 11:52:15 AM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbxGYYsgDykTfpDQISwmg_r070D8T6pY7CbzAS7OLmEfqqPRqRZCFeelG8B1dPvnIyILlg @2
+Đã ghi D:\Thiepbyhan\Version-A11\sheets\thiepbyhan-a29-nguyenngoclinh/log.json
+Open https://script.google.com/d/151xGDOtmY5b9NfggSXICLjvS05ZW6Qp_1fRjUNOkGxCqtf8aR2eqKYzx/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbxGYYsgDykTfpDQISwmg_r070D8T6pY7CbzAS7OLmEfqqPRqRZCFeelG8B1dPvnIyILlg/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-a29-nguyenngoclinh/public/index.html
+Ngày: Chủ nhật, 10/01/2027
+Deploy: cd "D:/Thiepbyhan/Version-A11/output/thiepbyhan-a29-nguyenngoclinh" && firebase deploy --only hosting
+
+{
+  "name": "thiepbyhan-a29-nguyenngoclinh",
+  "web": "https://thiepbyhan-a29-nguyenngoclinh.web.app",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1rP-PUtDEi9tGIe7QEUmdILsGK97KR4VW47PqJW54AdU/edit",
+  "script": "https://script.google.com/d/151xGDOtmY5b9NfggSXICLjvS05ZW6Qp_1fRjUNOkGxCqtf8aR2eqKYzx/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbxGYYsgDykTfpDQISwmg_r070D8T6pY7CbzAS7OLmEfqqPRqRZCFeelG8B1dPvnIyILlg/exec",
+  "firebase": "https://console.firebase.google.com/project/thiepbyhan-a29-nguyenngoclinh",
+  "file": "output/thiepbyhan-a29-nguyenngoclinh/public/index.html",
+  "luc": "11:52:23 20/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

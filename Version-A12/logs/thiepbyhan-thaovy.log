@@ -1,0 +1,49 @@
+=== 2026-12-22 14:03:46  thiepbyhan-thaovy ===
+[1/4] Kiểm tra config
+Không có khach/thiepbyhan-thaovy/anh1.* -> ẩn ảnh 1
+Không có khach/thiepbyhan-thaovy/anh2.* -> ẩn ảnh 2
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 2:04:04 PM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbykw6zBTL_qcrS7uuTDfgF-leKLZ12F85s8OcU8bvKOT9LAC0rTUh60mmKsGL14MZPM @3
+Đã ghi D:\Thiepbyhan\Version-A12\sheets\thiepbyhan-thaovy/log.json
+Open https://script.google.com/d/18ivCG9VXI1gcEmtXXmgJzHaOs8WpfgAdIRV4L5ov10zxv11A9YY45ENZ/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbykw6zBTL_qcrS7uuTDfgF-leKLZ12F85s8OcU8bvKOT9LAC0rTUh60mmKsGL14MZPM/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Không có khach/thiepbyhan-thaovy/anh1.* -> ẩn ảnh 1
+Không có khach/thiepbyhan-thaovy/anh2.* -> ẩn ảnh 2
+Đã tạo output/thiepbyhan-thaovy/public/index.html
+Ngày: Chủ Nhật, 27/12/2026
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-thaovy
+Deploy ...
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mA request to the Cloudflare API (/accounts/f580ffa535e0524684be98f02ea888ee/pages/projects) failed.[0m
+
+  Authentication error [code: 10000]
+  To learn more about this error, visit: [4mhttps://developers.cloudflare.com/api/resources/pages[0m
+
+
+🪵  Logs were written to "C:\Users\OS\AppData\Roaming\xdg.config\.wrangler\logs\wrangler-2026-12-22_07-04-28_118.log"
+<anonymous_script>:2
+
+
+SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at Socket.<anonymous> ([eval]:3:16)
+    at Socket.emit (node:events:526:24)
+    at endReadableNT (node:internal/streams/readable:2147:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+Node.js v26.14.0
+
+Không đọc được danh sách project Cloudflare
+
+
+Deploy lỗi
+

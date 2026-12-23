@@ -1,0 +1,10 @@
+{
+  "FIREBASE": {
+    "apiKey": "AIzaSyCogtKrZCXrbEYfBqTMaexSlDWbVOnsxeU",
+    "authDomain": "thiepbyhan-minhngoc.firebaseapp.com",
+    "projectId": "thiepbyhan-minhngoc",
+    "storageBucket": "thiepbyhan-minhngoc.firebasestorage.app",
+    "messagingSenderId": "172730479445",
+    "appId": "1:172730479445:web:3ce0b70dc1f2d089f875dc"
+  }
+}

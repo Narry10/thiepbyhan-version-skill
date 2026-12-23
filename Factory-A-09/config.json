@@ -1,0 +1,20 @@
+{
+  "HO_TEN": "Lê Bình Bảo Ngọc",
+  "TEN_GOI": "Ngọc",
+  "SDT": "0372157895",
+  "GIO": "09:30",
+  "NGAY": "02/01/2027",
+  "TRUONG": "Trường THPT Như Xuân II",
+  "DIA_CHI": "Thanh Hoá",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng+THPT+Nh%C6%B0+Xu%C3%A2n+II+Thanh+H%C3%B3a",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbx9iYYr9ms41UbIu8r4y20R6Ay9dgRuxyO7tkUVnTWycU36dYoRtALnIJ__6-lee_yK/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyCGZ32LPPi4wYJv9H_yOkEkjwDvv6wHKuA",
+    "authDomain": "thiepbyhan-baongoc.firebaseapp.com",
+    "projectId": "thiepbyhan-baongoc",
+    "storageBucket": "thiepbyhan-baongoc.firebasestorage.app",
+    "messagingSenderId": "802070059894",
+    "appId": "1:802070059894:web:cc4557c3d044ec0bef7857",
+    "measurementId": "G-ZY0YP41878"
+  }
+}

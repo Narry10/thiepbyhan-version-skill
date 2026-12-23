@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-mailinh",
+  "HO_TEN": "Mai Linh",
+  "TEN_GOI": "Mai Linh",
+  "SDT": "0384696239",
+  "GIO": "09:15 - 10:30",
+  "NGAY": "09/01/2027",
+  "THU": "",
+  "TRUONG": "Trường THPT Ngô Gia Tự",
+  "DIA_CHI": "Trường THPT Ngô Gia Tự, TP. Hải Phòng",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20THPT%20Ng%C3%B4%20Gia%20T%E1%BB%B1%2C%20TP.%20H%E1%BA%A3i%20Ph%C3%B2ng",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbxdCMcM3_Y8ZV4tUIZuyUqYhgK1jCA5ayR-VzZN4xViBcrbg7rQgZTSePRNivd_uoiF/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyCVzdzZZGwQ5jmbpkc3y8zlMpfQT_ozces",
+    "authDomain": "thiepbyhan-mailinh.firebaseapp.com",
+    "projectId": "thiepbyhan-mailinh",
+    "storageBucket": "thiepbyhan-mailinh.firebasestorage.app",
+    "messagingSenderId": "901660783051",
+    "appId": "1:901660783051:web:9ef461a2e6e2dbb82e864e"
+  }
+}

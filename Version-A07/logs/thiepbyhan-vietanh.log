@@ -1,0 +1,43 @@
+=== 2026-12-22 15:06:44  thiepbyhan-vietanh ===
+[1/4] Kiểm tra config
+Không có khach/thiepbyhan-vietanh/anh1.* -> khung oval để trống
+Không có khach/thiepbyhan-vietanh/anh2.* -> ảnh phong bì để trống
+Không có khach/thiepbyhan-vietanh/anh3.* -> ẩn ảnh người trên form
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-vietanh ...
+Created new document: https://drive.google.com/open?id=168vFLqQ8vCh6ps01klksAGC0zam7ZYuPcz0gKQj9YGU
+Created new script: https://script.google.com/d/1n2lYLGsvOhRaAR7PVq5ekhTQs3RPc-HpbEv-7TG0xB4E_ADhNPMO7YGb/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 3:07:11 PM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A07\sheets\thiepbyhan-vietanh/log.json
+Open https://script.google.com/d/1n2lYLGsvOhRaAR7PVq5ekhTQs3RPc-HpbEv-7TG0xB4E_ADhNPMO7YGb/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbyni_wpc6jeOmqf86sd7En-LeVRS1mtI6F-cb3KcAesn0xJEpHWLVjzQfA0amB6GErk/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Không có khach/thiepbyhan-vietanh/anh1.* -> khung oval để trống
+Không có khach/thiepbyhan-vietanh/anh2.* -> ảnh phong bì để trống
+Không có khach/thiepbyhan-vietanh/anh3.* -> ẩn ảnh người trên form
+Đã tạo output/thiepbyhan-vietanh/public/index.html (1.31 MB)
+Ngày: Thứ Sáu, 01/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-vietanh
+
+{
+  "name": "thiepbyhan-vietanh",
+  "web": "https://thiepbyhan-vietanh.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/168vFLqQ8vCh6ps01klksAGC0zam7ZYuPcz0gKQj9YGU/edit",
+  "script": "https://script.google.com/d/1n2lYLGsvOhRaAR7PVq5ekhTQs3RPc-HpbEv-7TG0xB4E_ADhNPMO7YGb/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbyni_wpc6jeOmqf86sd7En-LeVRS1mtI6F-cb3KcAesn0xJEpHWLVjzQfA0amB6GErk/exec",
+  "file": "output/thiepbyhan-vietanh/public/index.html",
+  "luc": "15:07:26 22/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

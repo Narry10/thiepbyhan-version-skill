@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-quynhanh",
+  "HO_TEN": "Khương Quỳnh Anh",
+  "TEN_GOI": "Quỳnh Anh",
+  "SDT": "0349118889",
+  "GIO": "09:30 - 11:30",
+  "NGAY": "31/01/2027",
+  "THU": "",
+  "TRUONG": "Trường THPT Tiên Hưng",
+  "DIA_CHI": "Trường THPT Tiên Hưng, Tỉnh Hưng Yên",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20THPT%20Ti%C3%AAn%20H%C6%B0ng%2C%20T%E1%BB%89nh%20H%C6%B0ng%20Y%C3%AAn",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbxjBQYWmKxfS4ZJjYlxOWXWzU1ZIbLbVXSPTeZ_HojH5lryx4y511e-A9qSH9E1T5pc2Q/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyAg6fFo86Yhaurf0Ptlgv20XegaorBHato",
+    "authDomain": "thiepbyhan-quynhanh.firebaseapp.com",
+    "projectId": "thiepbyhan-quynhanh",
+    "storageBucket": "thiepbyhan-quynhanh.firebasestorage.app",
+    "messagingSenderId": "946769937825",
+    "appId": "1:946769937825:web:ef5bfdad840f5c32d637e0"
+  }
+}

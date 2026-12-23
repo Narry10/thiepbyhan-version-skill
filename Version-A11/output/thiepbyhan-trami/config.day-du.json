@@ -1,0 +1,23 @@
+{
+  "TEN_DU_AN": "thiepbyhan-trami",
+  "HO_TEN": "Trà Mi",
+  "TEN_GOI": "Trà Mi",
+  "SDT": "0358274495",
+  "GIO": "09:15",
+  "NGAY": "13/02/2027",
+  "THU": "Thứ bảy",
+  "TRUONG": "Trường THPT Anh Sơn 2",
+  "DIA_CHI": "Thôn Xuân Lĩnh, Xã Yên Xuân, Tỉnh Nghệ An",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20THPT%20Anh%20S%C6%A1n%202%2C%20Th%C3%B4n%20Xu%C3%A2n%20L%C4%A9nh%2C%20X%C3%A3%20Y%C3%AAn%20Xu%C3%A2n%2C%20T%E1%BB%89nh%20Ngh%E1%BB%87%20An",
+  "NHAC_URL": "https://vt.tiktok.com/ZSGguKbKD/",
+  "DOI_MAU_URL": "https://vt.tiktok.com/ZSGguynWg/",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbxcZRSYpGD-g63rGjhc_Ie0v0irBsc28N0THNwwM2goazcAhTwOnNHAAvFsqn1aW6gMvw/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyDyRjHjehOL11IV76_FFNgYj6ZVJu0nCts",
+    "authDomain": "thiepbyhan-trami.firebaseapp.com",
+    "projectId": "thiepbyhan-trami",
+    "storageBucket": "thiepbyhan-trami.firebasestorage.app",
+    "messagingSenderId": "422656640049",
+    "appId": "1:422656640049:web:e443a5ffd0d1603c8d4110"
+  }
+}

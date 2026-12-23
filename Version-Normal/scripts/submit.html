@@ -1,0 +1,36 @@
+<script>
+{
+  const form = document.currentScript.previousElementSibling;
+  const url = '{{SHEET_URL}}';
+  const status = document.createElement('p');
+  status.setAttribute('role', 'status');
+  form.append(status);
+  let busy = false;
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (busy) return;
+    const data = new URLSearchParams(new FormData(form));
+    if (!data.get('name')?.trim() || !['yes', 'no'].includes(data.get('attend'))) {
+      status.textContent = 'Bạn điền tên và chọn có tham dự hay không nhé.';
+      return;
+    }
+    try {
+      const key = 'thiep-rsvp-id';
+      const id = localStorage.getItem(key) || crypto.randomUUID();
+      localStorage.setItem(key, id);
+      data.set('id', id);
+    } catch {}
+    busy = true;
+    status.textContent = 'Đang gửi…';
+    try {
+      const response = await fetch(url, {method:'POST', body:data});
+      if (!response.ok || !(await response.json()).ok) throw Error();
+      status.textContent = 'Cảm ơn bạn đã phản hồi!';
+    } catch {
+      status.textContent = 'Chưa gửi được, bạn thử lại nhé.';
+    } finally {
+      busy = false;
+    }
+  });
+}
+</script>

@@ -1,0 +1,65 @@
+=== 2026-12-20 16:34:20  thiepbyhan-donghan ===
+[1/4] Kiểm tra config
+Không có khach/x/anh1.* -> ẩn ảnh 1
+Không có khach/x/anh2.* -> ẩn ảnh 2
+=== 2026-12-20 16:35:12  thiepbyhan-donghan ===
+[1/4] Kiểm tra config
+Không có khach/x/anh1.* -> ẩn ảnh 1
+Không có khach/x/anh2.* -> ẩn ảnh 2
+[2/4] Firebase
+- Preparing the list of your Firebase projects
+✔ Preparing the list of your Firebase projects
+Tạo project thiepbyhan-donghan ...
+- Creating Google Cloud Platform project
+✖ Creating Google Cloud Platform project
+
+[1m[31mError:[39m[22m Failed to create project. See firebase-debug.log for more info.
+
+Không tạo được project (xem firebase-debug.log). Thường do ID đã có người dùng hoặc hết lượt tạo project.
+Nếu project đã hiện trong Google Cloud nhưng chưa có Firebase, chạy: firebase projects:addfirebase thiepbyhan-donghan
+rồi chạy lại script này.
+
+
+Lỗi ở bước Firebase
+
+=== 2026-12-20 16:47:57  thiepbyhan-donghan ===
+[1/4] Kiểm tra config
+Không có khach/thiepbyhan-donghan/anh1.* -> ẩn ảnh 1
+Không có khach/thiepbyhan-donghan/anh2.* -> ẩn ảnh 2
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-donghan ...
+Created new document: https://drive.google.com/open?id=1amK9URx2CLlT2aWBAW2nkxORMSsDK_q_79H3raN8rxU
+Created new script: https://script.google.com/d/1k5BLPZfW0HpA3_QOLsngqAB-C31c6Ge-fMjP1xyavv_UzJLC8wgu8NpY/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 4:48:24 PM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A12\sheets\thiepbyhan-donghan/log.json
+Open https://script.google.com/d/1k5BLPZfW0HpA3_QOLsngqAB-C31c6Ge-fMjP1xyavv_UzJLC8wgu8NpY/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzqXQg-JhknbwkbZyGtCeTmMeHL_BHR3n4WzlAkAivgDuaqokkUVyAKzj3imLVgPN6R8Q/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Không có khach/thiepbyhan-donghan/anh1.* -> ẩn ảnh 1
+Không có khach/thiepbyhan-donghan/anh2.* -> ẩn ảnh 2
+Đã tạo output/thiepbyhan-donghan/public/index.html
+Ngày: Chủ Nhật, 17/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-donghan
+
+{
+  "name": "thiepbyhan-donghan",
+  "web": "https://thiepbyhan-donghan.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1amK9URx2CLlT2aWBAW2nkxORMSsDK_q_79H3raN8rxU/edit",
+  "script": "https://script.google.com/d/1k5BLPZfW0HpA3_QOLsngqAB-C31c6Ge-fMjP1xyavv_UzJLC8wgu8NpY/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzqXQg-JhknbwkbZyGtCeTmMeHL_BHR3n4WzlAkAivgDuaqokkUVyAKzj3imLVgPN6R8Q/exec",
+  "file": "output/thiepbyhan-donghan/public/index.html",
+  "luc": "16:48:34 20/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

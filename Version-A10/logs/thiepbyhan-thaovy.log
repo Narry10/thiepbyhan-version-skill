@@ -1,0 +1,100 @@
+=== 2026-12-22 13:56:38  thiepbyhan-thaovy ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-thaovy ...
+Created new document: https://drive.google.com/open?id=1FBJM4c__WD-MWVjNtxqwvapZXqiq07MJHGKtTm3ddUY
+Created new script: https://script.google.com/d/18ivCG9VXI1gcEmtXXmgJzHaOs8WpfgAdIRV4L5ov10zxv11A9YY45ENZ/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 1:57:06 PM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A10\sheets\thiepbyhan-thaovy/log.json
+Open https://script.google.com/d/18ivCG9VXI1gcEmtXXmgJzHaOs8WpfgAdIRV4L5ov10zxv11A9YY45ENZ/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbykw6zBTL_qcrS7uuTDfgF-leKLZ12F85s8OcU8bvKOT9LAC0rTUh60mmKsGL14MZPM/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã thêm nhạc: basemusic.mp3
+Đã tạo output/thiepbyhan-thaovy/public/index.html
+Ngày: Chủ Nhật, 27/12/2026
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-thaovy
+Deploy ...
+Tạo project Cloudflare Pages thiepbyhan-thaovy ...
+
+ ⛅️ wrangler 4.176.0 (update available 4.176.2)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mA request to the Cloudflare API (/accounts/6c56370aaff78612cd5c1a643cc88d63/pages/projects) failed.[0m
+
+  An unknown error occurred. Contact your account team or Cloudflare support: [4mhttps://cfl.re/3WgEyrH[0m. [code: 8000000]
+  
+  If you think this is a bug, please open an issue at: [4mhttps://github.com/cloudflare/workers-sdk/issues/new/choose[0m
+
+
+🪵  Logs were written to "C:\Users\OS\AppData\Roaming\xdg.config\.wrangler\logs\wrangler-2026-12-22_06-57-29_341.log"
+
+Không tạo được project thiepbyhan-thaovy
+
+
+Deploy lỗi
+
+=== 2026-12-22 13:58:03  thiepbyhan-thaovy ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 1:58:13 PM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbykw6zBTL_qcrS7uuTDfgF-leKLZ12F85s8OcU8bvKOT9LAC0rTUh60mmKsGL14MZPM @2
+Đã ghi D:\Thiepbyhan\Version-A10\sheets\thiepbyhan-thaovy/log.json
+Open https://script.google.com/d/18ivCG9VXI1gcEmtXXmgJzHaOs8WpfgAdIRV4L5ov10zxv11A9YY45ENZ/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbykw6zBTL_qcrS7uuTDfgF-leKLZ12F85s8OcU8bvKOT9LAC0rTUh60mmKsGL14MZPM/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã thêm nhạc: basemusic.mp3
+Đã tạo output/thiepbyhan-thaovy/public/index.html
+Ngày: Chủ Nhật, 27/12/2026
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-thaovy
+Deploy ...
+Uploading... (0/1)
+Uploading... (1/1)
+✨ Success! Uploaded 1 files (2.40 sec)
+
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://1aca8a6f.thiepbyhan-thaovy.pages.dev
+
+Link thiệp: https://thiepbyhan-thaovy.pages.dev
+
+{
+  "name": "thiepbyhan-thaovy",
+  "web": "https://thiepbyhan-thaovy.pages.dev",
+  "daDeploy": true,
+  "sheet": "https://docs.google.com/spreadsheets/d/1FBJM4c__WD-MWVjNtxqwvapZXqiq07MJHGKtTm3ddUY/edit",
+  "script": "https://script.google.com/d/18ivCG9VXI1gcEmtXXmgJzHaOs8WpfgAdIRV4L5ov10zxv11A9YY45ENZ/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbykw6zBTL_qcrS7uuTDfgF-leKLZ12F85s8OcU8bvKOT9LAC0rTUh60mmKsGL14MZPM/exec",
+  "file": "output/thiepbyhan-thaovy/public/index.html",
+  "luc": "13:58:42 22/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

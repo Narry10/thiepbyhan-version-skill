@@ -1,0 +1,11 @@
+{
+  "name": "thiepbyhan-quynhanh",
+  "web": "https://thiepbyhan-quynhanh.web.app",
+  "daDeploy": true,
+  "sheet": "https://docs.google.com/spreadsheets/d/1stx9jQGKfPbkgPumZXh7_VC211dc635cD5RjqXlTcT0/edit",
+  "script": "https://script.google.com/d/1KcNQvqvqD7txYciyoCy4pl4Cdd6UYvmEsPwqpW58d_BOxZj3jXt88zHc/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbxjBQYWmKxfS4ZJjYlxOWXWzU1ZIbLbVXSPTeZ_HojH5lryx4y511e-A9qSH9E1T5pc2Q/exec",
+  "firebase": "https://console.firebase.google.com/project/thiepbyhan-quynhanh",
+  "file": "output/thiepbyhan-quynhanh/public/index.html",
+  "luc": "14:29:33 20/12/2026"
+}

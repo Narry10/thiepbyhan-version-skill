@@ -1,0 +1,6 @@
+/output/
+/logs/
+/log.json
+/scripts/sheets/
+/scripts/output-firebase/
+**/firebase-debug.log

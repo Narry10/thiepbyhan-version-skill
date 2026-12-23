@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-nguyenkhanhlinh",
+  "HO_TEN": "Nguyễn Khánh Linh",
+  "TEN_GOI": "Khánh Linh",
+  "SDT": "0000000000",
+  "GIO": "10:00 - 11:30",
+  "NGAY": "21/02/2027",
+  "THU": "",
+  "TRUONG": "Trường THPT Nguyên Hồng",
+  "DIA_CHI": "Trường THPT Nguyên Hồng, Phường Bắc Giang, Tỉnh Bắc Ninh",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20THPT%20Nguy%C3%AAn%20H%E1%BB%93ng%2C%20Ph%C6%B0%E1%BB%9Dng%20B%E1%BA%AFc%20Giang%2C%20T%E1%BB%89nh%20B%E1%BA%AFc%20Ninh",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzOedfqMRXCdveK1Gi6TLzZC9Lbc9DSOA5bI5MhQMzXPHGdTaS-8Nx-At1RFxhZZrc/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyDcvFnnn0NupJWFQbcE8ReEq1rHOuXw2Ro",
+    "authDomain": "thiepbyhan-nguyenkhanhlinh.firebaseapp.com",
+    "projectId": "thiepbyhan-nguyenkhanhlinh",
+    "storageBucket": "thiepbyhan-nguyenkhanhlinh.firebasestorage.app",
+    "messagingSenderId": "887362423119",
+    "appId": "1:887362423119:web:1512516a5f98b3177edd3a"
+  }
+}

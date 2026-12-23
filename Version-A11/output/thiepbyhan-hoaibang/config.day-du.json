@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-hoaibang",
+  "HO_TEN": "Lê Nguyễn Hoài Băng",
+  "TEN_GOI": "Hoài Băng",
+  "SDT": "0384783722",
+  "GIO": "10:00",
+  "NGAY": "31/01/2027",
+  "THU": "",
+  "TRUONG": "Trường THPT Hàm Rồng",
+  "DIA_CHI": "13 Chu Văn An, Phường Hạc Thành, Thanh Hoá",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=THPT%20H%C3%A0m%20R%E1%BB%93ng%2C%2013%20Chu%20V%C4%83n%20An%2C%20Ph%C6%B0%E1%BB%9Dng%20H%E1%BA%A1c%20Th%C3%A0nh%2C%20Thanh%20Ho%C3%A1",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbwaC3yEDkuuemwvfi7n_N12--DTW-Q-08aEtH-haTlmRMYHNUoOkIQ_BWQfD_H013zrJg/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyBeJVe1X3GSb_fUWoboKM3yask3bns-McE",
+    "authDomain": "thiepbyhan-hoaibang.firebaseapp.com",
+    "projectId": "thiepbyhan-hoaibang",
+    "storageBucket": "thiepbyhan-hoaibang.firebasestorage.app",
+    "messagingSenderId": "785190549699",
+    "appId": "1:785190549699:web:4702bdfdfd1302f318ca76"
+  }
+}

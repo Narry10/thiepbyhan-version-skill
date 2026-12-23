@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-huyentrang",
+  "HO_TEN": "Lê Thị Huyền Trang",
+  "TEN_GOI": "Huyền Trang",
+  "SDT": "0878086584",
+  "GIO": "09:30 - 10:30",
+  "NGAY": "21/02/2027",
+  "THU": "",
+  "TRUONG": "Trung tâm GDNN-GDTX Như Thanh",
+  "DIA_CHI": "Thôn Bến Sung 2, Xã Như Thanh, Thanh Hoá",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Trung%20t%C3%A2m%20GDNN-GDTX%20Nh%C6%B0%20Thanh%2C%20Th%C3%B4n%20B%E1%BA%BFn%20Sung%202%2C%20X%C3%A3%20Nh%C6%B0%20Thanh%2C%20Thanh%20Ho%C3%A1",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbwsChYzGH3BaCWu_VU6qmz7hrVrvUAs4gDJjwxBlW57n63jIg3TcNXpMf88H65oHmED/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyDfHRt9_gcwpI4DHYzmFR6Obdv1JLZepuA",
+    "authDomain": "thiepbyhan-huyentrang.firebaseapp.com",
+    "projectId": "thiepbyhan-huyentrang",
+    "storageBucket": "thiepbyhan-huyentrang.firebasestorage.app",
+    "messagingSenderId": "623321496256",
+    "appId": "1:623321496256:web:020ac46ab4caf98995cb25"
+  }
+}

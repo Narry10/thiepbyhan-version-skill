@@ -1,0 +1,24 @@
+{
+  "TEN_DU_AN": "thiepbyhan-ngochoai",
+  "HO_TEN": "Đặng Thị Ngọc Hoài",
+  "TEN_GOI": "Ngọc Hoài",
+  "SDT": "0968 530 858",
+  "GIO": "10:30",
+  "NGAY": "14/02/2027",
+  "THU": "Chủ Nhật",
+  "TRUONG": "THPT Nam Yên Thành",
+  "TINH": "Nghệ An",
+  "DIA_CHI": "Xóm Bùi Hạ, Xã Yên Trung, Tỉnh Nghệ An",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20THPT%20Nam%20Y%C3%AAn%20Th%C3%A0nh%2C%20X%C3%A3%20Y%C3%AAn%20Trung%2C%20Ngh%E1%BB%87%20An",
+  "BANG_CHU": "",
+  "LOP": "C1 - K20",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzrnwmtrY493mq3ZqkCrzvUAQFYuAbpsdQVN_x5tjxwxkJnIq-j-kr8L4W7njIjvb0WAw/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyB1piGt3H3B5xGQGY2rgdsBwdc1l9p3IJQ",
+    "authDomain": "thiepbyhan-ngochoai.firebaseapp.com",
+    "projectId": "thiepbyhan-ngochoai",
+    "storageBucket": "thiepbyhan-ngochoai.firebasestorage.app",
+    "messagingSenderId": "221549699032",
+    "appId": "1:221549699032:web:831b9098dbacbe91989cad"
+  }
+}

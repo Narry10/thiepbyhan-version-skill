@@ -1,0 +1,21 @@
+{
+  "TEN_DU_AN": "thiepbyhan-a29-nguyenngoclinh",
+  "HO_TEN": "Nguyễn Ngọc Linh",
+  "TEN_GOI": "Linh",
+  "SDT": "0353858888",
+  "GIO": "10:00",
+  "NGAY": "10/01/2027",
+  "THU": "Chủ nhật",
+  "TRUONG": "Trường Trung học cơ sở Vinschool Ocean Park",
+  "DIA_CHI": "B3 - TH01, Gia Lâm Residence, Khu đô thị Vinhomes Ocean Park, Gia Lâm, Hà Nội",
+  "MAPS_URL": "https://www.google.com/maps/search/?api=1&query=Trung+hoc+Vinschool+Ocean+Park",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbxGYYsgDykTfpDQISwmg_r070D8T6pY7CbzAS7OLmEfqqPRqRZCFeelG8B1dPvnIyILlg/exec",
+  "FIREBASE": {
+    "apiKey": "AIzaSyCzoWGJAI0dds4k0068trc108DGfFU-XbI",
+    "authDomain": "thiepbyhan-a29-nguyenngoclinh.firebaseapp.com",
+    "projectId": "thiepbyhan-a29-nguyenngoclinh",
+    "storageBucket": "thiepbyhan-a29-nguyenngoclinh.firebasestorage.app",
+    "messagingSenderId": "132997105403",
+    "appId": "1:132997105403:web:7ea2fd332ee7854744125e"
+  }
+}

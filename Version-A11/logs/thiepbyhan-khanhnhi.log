@@ -1,0 +1,100 @@
+=== 2026-12-20 13:04:52  thiepbyhan-khanhnhi ===
+[1/4] Kiểm tra config
+[2/4] Firebase
+- Preparing the list of your Firebase projects
+✔ Preparing the list of your Firebase projects
+Tạo project thiepbyhan-khanhnhi ...
+- Creating Google Cloud Platform project
+✖ Creating Google Cloud Platform project
+
+[1m[31mError:[39m[22m Failed to create project. See firebase-debug.log for more info.
+
+Không tạo được project (xem firebase-debug.log). Thường do ID đã có người dùng hoặc hết lượt tạo project.
+Nếu project đã hiện trong Google Cloud nhưng chưa có Firebase, chạy: firebase projects:addfirebase thiepbyhan-khanhnhi
+rồi chạy lại script này.
+
+
+Lỗi ở bước Firebase
+
+=== 2026-12-20 13:14:25  thiepbyhan-khanhnhi ===
+[1/4] Kiểm tra config
+[2/4] Firebase
+- Preparing the list of your Firebase projects
+✔ Preparing the list of your Firebase projects
+Tạo project thiepbyhan-khanhnhi ...
+- Creating Google Cloud Platform project
+✖ Creating Google Cloud Platform project
+
+[1m[31mError:[39m[22m Failed to create project. See firebase-debug.log for more info.
+
+Không tạo được project (xem firebase-debug.log). Thường do ID đã có người dùng hoặc hết lượt tạo project.
+Nếu project đã hiện trong Google Cloud nhưng chưa có Firebase, chạy: firebase projects:addfirebase thiepbyhan-khanhnhi
+rồi chạy lại script này.
+
+
+Lỗi ở bước Firebase
+
+=== 2026-12-20 13:16:13  thiepbyhan-khanhnhi ===
+[1/4] Kiểm tra config
+[2/4] Firebase
+- Preparing the list of your Firebase projects
+✔ Preparing the list of your Firebase projects
+Tạo project thiepbyhan-khanhnhi ...
+- Creating Google Cloud Platform project
+✔ Creating Google Cloud Platform project
+- Adding Firebase resources to Google Cloud Platform project
+✔ Adding Firebase resources to Google Cloud Platform project
+
+=== Your Firebase project is ready! ===
+
+Project information:
+   - Project ID: [1mthiepbyhan-khanhnhi[22m
+   - Project Name: [1mthiepbyhan-khanhnhi[22m
+
+Firebase console is available at
+https://console.firebase.google.com/project/[1mthiepbyhan-khanhnhi[22m/overview
+- Preparing the list of your Firebase WEB apps
+✔ Preparing the list of your Firebase WEB apps
+Tạo web app ...
+- Creating your Web app
+✔ Creating your Web app
+- Downloading configuration data of your Firebase WEB app
+✔ Downloading configuration data of your Firebase WEB app
+Đã xuất output-firebase/thiepbyhan-khanhnhi.json
+Chưa có measurementId: muốn xem Analytics thì bật trong Console (Project settings > Integrations > Google Analytics) rồi chạy lại script này.
+Xong Firebase: thiepbyhan-khanhnhi
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-khanhnhi ...
+Created new document: https://drive.google.com/open?id=13qE-P1LayHAa7lBFqnhztKsaHjcA3EvGf4pjk0jG-M4
+Created new script: https://script.google.com/d/1GHriNRmnJUTi2E2XG0B1WlMW0r_1aPTekhcccDaFHvWXPAL-ie_avnta/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 1:17:24 PM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A11\sheets\thiepbyhan-khanhnhi/log.json
+Open https://script.google.com/d/1GHriNRmnJUTi2E2XG0B1WlMW0r_1aPTekhcccDaFHvWXPAL-ie_avnta/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbxe1ixqRwhPvMFaeU9Ujqx-l2VZhPdiTIt1BYxq7gF3HZ-QNKNhqw9vteK8yTTEGToF/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-khanhnhi/public/index.html
+Ngày: Thứ Bảy, 27/02/2027
+Deploy: cd "D:/Thiepbyhan/Version-A11/output/thiepbyhan-khanhnhi" && firebase deploy --only hosting
+
+{
+  "name": "thiepbyhan-khanhnhi",
+  "web": "https://thiepbyhan-khanhnhi.web.app",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/13qE-P1LayHAa7lBFqnhztKsaHjcA3EvGf4pjk0jG-M4/edit",
+  "script": "https://script.google.com/d/1GHriNRmnJUTi2E2XG0B1WlMW0r_1aPTekhcccDaFHvWXPAL-ie_avnta/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbxe1ixqRwhPvMFaeU9Ujqx-l2VZhPdiTIt1BYxq7gF3HZ-QNKNhqw9vteK8yTTEGToF/exec",
+  "firebase": "https://console.firebase.google.com/project/thiepbyhan-khanhnhi",
+  "file": "output/thiepbyhan-khanhnhi/public/index.html",
+  "luc": "13:17:32 20/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

@@ -1,0 +1,40 @@
+<!-- thiep:rsvp -->
+<style>
+.tw-rsvp{--r:#834652;--k:#553f45;--c:#fbf7f0;box-sizing:border-box;position:relative;width:min(100%,480px);margin:0 auto;padding:44px 20px 64px;font:500 18px/1.5 "Cormorant Garamond",Georgia,serif;color:var(--k);font-variant-numeric:lining-nums}
+.tw-rsvp *{box-sizing:border-box;min-width:0}.tw-rsvp p{margin:0}
+.tw-rsvp h2{font:400 clamp(44px,14.500vw,58px)/1.05 "Pinyon Script",cursive;color:var(--r);text-align:center;margin:0 0 26px}
+.tw-rsvp .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 28px;border:0;border-radius:999px;background:var(--r);color:#fff;font:600 18px/1.2 "Cormorant Garamond",Georgia,serif;text-decoration:none;cursor:pointer;transition:filter .2s}.tw-rsvp .btn:hover{filter:brightness(.88)}
+.tw-rsvp h2{-webkit-text-stroke:9px #fff;paint-order:stroke fill;filter:drop-shadow(0 2px 2px #59473d40);margin:0 0 26px;position:relative;z-index:3;flex:1;font-size:clamp(42px,13vw,56px);white-space:nowrap}
+.tw-rsvp .h{display:flex;align-items:flex-end;gap:2px;margin:0 -6px 0 -14px}.tw-rsvp .h img{display:block;flex:none;width:47%;height:auto;margin-bottom:-6px;filter:drop-shadow(0 5px 8px #59473d45)}
+.tw-rsvp .f{position:relative;z-index:2;background:var(--c);border-radius:14px;padding:28px 22px 24px;box-shadow:0 10px 26px #59473d2b}
+.tw-rsvp label,.tw-rsvp legend{display:block;font-weight:600;padding:0;margin:0 0 6px}.tw-rsvp fieldset{border:0;margin:18px 0;padding:0}
+.tw-rsvp input[type=text],.tw-rsvp textarea{width:100%;border:1px solid color-mix(in srgb,var(--r) 60%,#fff);border-radius:8px;background:#fff;color:var(--k);padding:10px 12px;font:inherit}.tw-rsvp textarea{height:96px;resize:vertical;display:block}
+.tw-rsvp .o{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;margin-top:8px;border-radius:8px;background:#eaefdf;border:1px solid transparent;cursor:pointer;font-weight:500}.tw-rsvp .o input{accent-color:var(--r);width:18px;height:18px;margin:0;flex:none}.tw-rsvp .o:has(:checked){border-color:var(--r)}
+.tw-rsvp .btn{width:100%;margin-top:18px}.tw-rsvp .e{color:#a3261c;font-weight:600;margin-top:10px}.tw-rsvp .e:empty{display:none}.tw-rsvp .n{text-align:center;font-size:15px;margin-top:10px}
+.tw-rsvp .k{text-align:center;outline:0}.tw-rsvp .k strong{display:block;font:400 42px/1.15 "Pinyon Script",cursive;color:var(--r);margin:6px 0 8px;overflow-wrap:anywhere}.tw-rsvp .u{background:none;border:0;color:var(--r);font:inherit;text-decoration:underline;min-height:44px;cursor:pointer;margin-top:8px}.tw-rsvp [hidden]{display:none!important}
+.tw-rsvp .btn[aria-busy=true]{cursor:wait}.tw-rsvp .btn[aria-busy=true]::before{content:"";width:18px;height:18px;margin-right:10px;border:2px solid #ffffff66;border-top-color:#fff;border-radius:50%;animation:tw-spin .8s linear infinite!important}@keyframes tw-spin{to{transform:rotate(360deg)}}
+</style>
+<section class="tw-rsvp" id="rsvp" data-url="{{SHEET_URL}}" data-thanks="Cảm ơn" data-yes="Hẹn gặp bạn nhé!" data-no="Tiếc quá! Cảm ơn bạn đã báo cho mình biết nhé.">
+<div class="h"><h2>Xác nhận<br>tham dự</h2></div>
+<div class="f"><form novalidate>
+ <label for="tw-name">Tên của bạn</label><input type="text" id="tw-name" name="name" autocomplete="name" maxlength="80">
+ <fieldset><legend>Bạn sẽ đến tham dự chứ?</legend><label class="o"><input type="radio" name="attend" value="yes">Tất nhiên rồi!</label><label class="o"><input type="radio" name="attend" value="no">Mình bận mất rồi!</label></fieldset>
+ <label for="tw-msg">Gửi lời nhắn đến mình nha</label><textarea id="tw-msg" name="message" maxlength="500"></textarea>
+ <p class="e" role="alert"></p><button class="btn">Xác nhận</button>
+ 
+</form>
+<div class="k" tabindex="-1" hidden><strong></strong><p class="m"></p><button class="u" type="button">Sửa phản hồi</button></div></div>
+<script>
+{const s=document.currentScript.closest('.tw-rsvp'),q=x=>s.querySelector(x),f=q('form'),e=q('.e'),k=q('.k'),b=q('.btn');
+f.addEventListener('submit',async ev=>{ev.preventDefault();const d=new FormData(f),n=d.get('name').trim(),a=d.get('attend');e.textContent='';
+ if(!n){e.textContent='Bạn điền tên giúp mình nhé.';f.elements.name.focus();return}
+ if(!a){e.textContent='Bạn chọn có đến hay không giúp mình nhé.';f.elements.attend[0].focus();return}
+ try{const key='thiep-rsvp-id',id=localStorage.getItem(key)||crypto.randomUUID();localStorage.setItem(key,id);d.set('id',id)}catch{}
+ if(s.dataset.url){b.disabled=true;b.setAttribute("aria-busy","true");
+  try{const r=await fetch(s.dataset.url,{method:'POST',body:new URLSearchParams(d)});if(!r.ok||!(await r.json()).ok)throw 0}
+  catch{e.textContent='Chưa gửi được, bạn kiểm tra mạng rồi thử lại nhé.';return}finally{b.disabled=false;b.removeAttribute("aria-busy")}}
+ q('.k strong').textContent=s.dataset.thanks+' '+n+'!';q('.m').textContent=a==='yes'?s.dataset.yes:s.dataset.no;
+ f.hidden=true;k.hidden=false;k.focus({preventScroll:true});k.scrollIntoView({block:'center'})});
+q('.u').addEventListener('click',()=>{k.hidden=true;f.hidden=false;f.elements.name.focus()});}
+</script></section>
+<!-- /thiep:rsvp -->

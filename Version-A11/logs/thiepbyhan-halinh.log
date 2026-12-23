@@ -1,0 +1,37 @@
+=== 2026-12-20 23:31:35  thiepbyhan-halinh ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-halinh ...
+Created new document: https://drive.google.com/open?id=1eqa4CmfN_03Af6_TZRsDbYKmHkX0EVRonbiQsuXHTPU
+Created new script: https://script.google.com/d/1TG2KHQsJtdcWeg5s69xJ0XrKX3FMJqlUgem1RXahnOBUbYNHG0z_BSxr/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 11:32:02 PM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A11\sheets\thiepbyhan-halinh/log.json
+Open https://script.google.com/d/1TG2KHQsJtdcWeg5s69xJ0XrKX3FMJqlUgem1RXahnOBUbYNHG0z_BSxr/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbz1mfg9FAAoGH8D2K7GrPaPmTVSuF5zM1sX0bHj60FsSYo8v7Ctut_dqixk97ga33kD/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-halinh/public/index.html
+Ngày: Thứ Sáu, 01/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-halinh
+
+{
+  "name": "thiepbyhan-halinh",
+  "web": "https://thiepbyhan-halinh.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1eqa4CmfN_03Af6_TZRsDbYKmHkX0EVRonbiQsuXHTPU/edit",
+  "script": "https://script.google.com/d/1TG2KHQsJtdcWeg5s69xJ0XrKX3FMJqlUgem1RXahnOBUbYNHG0z_BSxr/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbz1mfg9FAAoGH8D2K7GrPaPmTVSuF5zM1sX0bHj60FsSYo8v7Ctut_dqixk97ga33kD/exec",
+  "file": "output/thiepbyhan-halinh/public/index.html",
+  "luc": "23:32:13 20/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
