@@ -1,0 +1,391 @@
+👋 You are logged in with an OAuth Token, associated with the email hanthiep05@gmail.com.
+- email_routing (write)
+- email_sending (write)
+=== A10 thiepbyhan-tranphuonganh 01:06:04 ===
+=== 2026-12-24 01:06:04  thiepbyhan-tranphuonganh ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-tranphuonganh ...
+Created new document: https://drive.google.com/open?id=1kNwHa4ElpwbGXyEYYgp27-nX_35JgWrFMn-UtHX260Q
+Created new script: https://script.google.com/d/1gz8QlgQWe6Pg3ATMuoJ6VFE0Sdkqa6Rqjgxnbb9P1MYSHqdsd8K4avPS/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 1:06:29 AM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A10\sheets\thiepbyhan-tranphuonganh/log.json
+Open https://script.google.com/d/1gz8QlgQWe6Pg3ATMuoJ6VFE0Sdkqa6Rqjgxnbb9P1MYSHqdsd8K4avPS/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzPKezTONwnQNLgrln7KsRKRc3LqrfrZZijsbAwHTl4FbwqWyp05FIRhS36Q6vF-xcV/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã thêm nhạc: basemusic.mp3
+Đã tạo output/thiepbyhan-tranphuonganh/public/index.html
+Ngày: Thứ Bảy, 23/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-tranphuonganh
+Deploy ...
+Tạo project Cloudflare Pages thiepbyhan-tranphuonganh ...
+
+ ⛅️ wrangler 4.176.0 (update available 4.177.0)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+✨ Successfully created the 'thiepbyhan-tranphuonganh' project. It will be available at https://thiepbyhan-tranphuonganh.pages.dev/ once you create your first deployment.
+To deploy a folder of assets, run 'wrangler pages deploy [directory]'.
+Notice to agents: this project was created directly on Cloudflare Pages because --force was set, bypassing delegation to Cloudflare Workers. This is the only time you need --force: this project now exists, so subsequent commands will run directly against Cloudflare Pages and will not be delegated to Cloudflare Workers. Do not pass --force on future commands.
+
+ ⛅️ wrangler 4.176.0 (update available 4.177.0)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+Uploading... (0/1)
+Uploading... (1/1)
+✨ Success! Uploaded 1 files (3.37 sec)
+
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://661ef855.thiepbyhan-tranphuonganh.pages.dev
+
+Link thiệp: https://thiepbyhan-tranphuonganh.pages.dev
+
+{
+  "name": "thiepbyhan-tranphuonganh",
+  "web": "https://thiepbyhan-tranphuonganh.pages.dev",
+  "daDeploy": true,
+  "sheet": "https://docs.google.com/spreadsheets/d/1kNwHa4ElpwbGXyEYYgp27-nX_35JgWrFMn-UtHX260Q/edit",
+  "script": "https://script.google.com/d/1gz8QlgQWe6Pg3ATMuoJ6VFE0Sdkqa6Rqjgxnbb9P1MYSHqdsd8K4avPS/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzPKezTONwnQNLgrln7KsRKRc3LqrfrZZijsbAwHTl4FbwqWyp05FIRhS36Q6vF-xcV/exec",
+  "file": "output/thiepbyhan-tranphuonganh/public/index.html",
+  "luc": "01:07:07 24/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
+=== A11 thiepbyhan-nhutthy 01:07:07 ===
+=== 2026-12-24 01:07:08  thiepbyhan-nhutthy ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-nhutthy ...
+Created new document: https://drive.google.com/open?id=1SgqBu--ljzQ7_LpHo5g1uRZdQv0zC-lORUib3TWLqM4
+Created new script: https://script.google.com/d/1cwhHCMs1d3_a23Y4vNxsdHxLWA9N9Arsp4pfWqek9zR4-0HXxuDqsqXT/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 1:07:36 AM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A11\sheets\thiepbyhan-nhutthy/log.json
+Open https://script.google.com/d/1cwhHCMs1d3_a23Y4vNxsdHxLWA9N9Arsp4pfWqek9zR4-0HXxuDqsqXT/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbwV5f2g2NeZ8sK2g1v0LoNYxksexagCzYg3Vr1TVlCek3_y2ZnNU6i0A-gU0Bi_q7-I/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-nhutthy/public/index.html
+Ngày: Chủ Nhật, 27/12/2026
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-nhutthy
+Deploy ...
+Tạo project Cloudflare Pages thiepbyhan-nhutthy ...
+
+ ⛅️ wrangler 4.176.0 (update available 4.177.0)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+✨ Successfully created the 'thiepbyhan-nhutthy' project. It will be available at https://thiepbyhan-nhutthy.pages.dev/ once you create your first deployment.
+To deploy a folder of assets, run 'wrangler pages deploy [directory]'.
+Notice to agents: this project was created directly on Cloudflare Pages because --force was set, bypassing delegation to Cloudflare Workers. This is the only time you need --force: this project now exists, so subsequent commands will run directly against Cloudflare Pages and will not be delegated to Cloudflare Workers. Do not pass --force on future commands.
+
+ ⛅️ wrangler 4.176.0 (update available 4.177.0)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+Uploading... (0/1)
+Uploading... (1/1)
+✨ Success! Uploaded 1 files (3.73 sec)
+
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://47546c32.thiepbyhan-nhutthy.pages.dev
+
+Link thiệp: https://thiepbyhan-nhutthy.pages.dev
+
+{
+  "name": "thiepbyhan-nhutthy",
+  "web": "https://thiepbyhan-nhutthy.pages.dev",
+  "daDeploy": true,
+  "sheet": "https://docs.google.com/spreadsheets/d/1SgqBu--ljzQ7_LpHo5g1uRZdQv0zC-lORUib3TWLqM4/edit",
+  "script": "https://script.google.com/d/1cwhHCMs1d3_a23Y4vNxsdHxLWA9N9Arsp4pfWqek9zR4-0HXxuDqsqXT/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbwV5f2g2NeZ8sK2g1v0LoNYxksexagCzYg3Vr1TVlCek3_y2ZnNU6i0A-gU0Bi_q7-I/exec",
+  "file": "output/thiepbyhan-nhutthy/public/index.html",
+  "luc": "01:08:14 24/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
+=== A11 thiepbyhan-minhhai 01:08:14 ===
+=== 2026-12-24 01:08:15  thiepbyhan-minhhai ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-minhhai ...
+Created new document: https://drive.google.com/open?id=17hVa5JecSTThG0wGjcPTSq7UEjsuyxaA5aTP8vt2QrU
+Created new script: https://script.google.com/d/149BjObAvMFFU9GsDPE7IJkrOIdWV190kiIB3zeAdSJY-N8O-Ta2tYUaw/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 1:08:38 AM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A11\sheets\thiepbyhan-minhhai/log.json
+Open https://script.google.com/d/149BjObAvMFFU9GsDPE7IJkrOIdWV190kiIB3zeAdSJY-N8O-Ta2tYUaw/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbyYHCyG_yJZB6ALHCjj--Oxr9Q_cZqRCUBv3XD0CtDLZm8D5yUqvfddlyLykAar4Dp1fQ/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-minhhai/public/index.html
+Ngày: Chủ Nhật, 24/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-minhhai
+Deploy ...
+Tạo project Cloudflare Pages thiepbyhan-minhhai ...
+
+ ⛅️ wrangler 4.176.0 (update available 4.177.0)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+✨ Successfully created the 'thiepbyhan-minhhai' project. It will be available at https://thiepbyhan-minhhai.pages.dev/ once you create your first deployment.
+To deploy a folder of assets, run 'wrangler pages deploy [directory]'.
+Notice to agents: this project was created directly on Cloudflare Pages because --force was set, bypassing delegation to Cloudflare Workers. This is the only time you need --force: this project now exists, so subsequent commands will run directly against Cloudflare Pages and will not be delegated to Cloudflare Workers. Do not pass --force on future commands.
+
+ ⛅️ wrangler 4.176.0 (update available 4.177.0)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+Uploading... (0/1)
+Uploading... (1/1)
+✨ Success! Uploaded 1 files (4.02 sec)
+
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://dd238b8f.thiepbyhan-minhhai.pages.dev
+
+Link thiệp: https://thiepbyhan-minhhai.pages.dev
+
+{
+  "name": "thiepbyhan-minhhai",
+  "web": "https://thiepbyhan-minhhai.pages.dev",
+  "daDeploy": true,
+  "sheet": "https://docs.google.com/spreadsheets/d/17hVa5JecSTThG0wGjcPTSq7UEjsuyxaA5aTP8vt2QrU/edit",
+  "script": "https://script.google.com/d/149BjObAvMFFU9GsDPE7IJkrOIdWV190kiIB3zeAdSJY-N8O-Ta2tYUaw/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbyYHCyG_yJZB6ALHCjj--Oxr9Q_cZqRCUBv3XD0CtDLZm8D5yUqvfddlyLykAar4Dp1fQ/exec",
+  "file": "output/thiepbyhan-minhhai/public/index.html",
+  "luc": "01:09:18 24/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
+=== A12 thiepbyhan-nguyetanh 01:09:18 ===
+=== 2026-12-24 01:09:18  thiepbyhan-nguyetanh ===
+[1/4] Kiểm tra config
+Không có khach/thiepbyhan-nguyetanh/anh1.* -> ẩn ảnh 1
+Không có khach/thiepbyhan-nguyetanh/anh2.* -> ẩn ảnh 2
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-nguyetanh ...
+Created new document: https://drive.google.com/open?id=1MIMu6OJ_Bf3mGNooCBcAQt-iHIpeKuvTGUkQggPvkMU
+Created new script: https://script.google.com/d/1wSGionF8NZ0dyP3HKs5Ipl5PdwEA749t16OOl0_WhNr25rapG8SwCmGl/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 1:09:43 AM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A12\sheets\thiepbyhan-nguyetanh/log.json
+Open https://script.google.com/d/1wSGionF8NZ0dyP3HKs5Ipl5PdwEA749t16OOl0_WhNr25rapG8SwCmGl/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzYmZDi5ucz_GPeO9GT3YubX23h1qJcr-I41U_AUBwqoWLLXhCkY6G9E8lXJYfkmFbj/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Không có khach/thiepbyhan-nguyetanh/anh1.* -> ẩn ảnh 1
+Không có khach/thiepbyhan-nguyetanh/anh2.* -> ẩn ảnh 2
+Đã tạo output/thiepbyhan-nguyetanh/public/index.html
+Ngày: Chủ Nhật, 17/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-nguyetanh
+Deploy ...
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mA fetch request failed, likely due to a connectivity issue.[0m
+
+  
+  Common causes:
+    - No internet connection or network connectivity problems
+    - Firewall or VPN blocking the request
+    - Network proxy configuration issues
+  
+  Please check your network connection and try again.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mfetch failed[0m
+
+
+🪵  Logs were written to "C:\Users\OS\AppData\Roaming\xdg.config\.wrangler\logs\wrangler-2026-12-23_18-10-09_021.log"
+<anonymous_script>:1
+[32mIf you think this is a bug then please create an issue at https://github.com/cloudflare/workers-sdk/issues/new/choose[0m
+   ^
+
+SyntaxError: Expected ',' or ']' after array element in JSON at position 3 (line 1 column 4)
+    at JSON.parse (<anonymous>)
+    at Socket.<anonymous> ([eval]:3:16)
+    at Socket.emit (node:events:526:24)
+    at endReadableNT (node:internal/streams/readable:2147:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+Node.js v26.14.0
+
+Không đọc được danh sách project Cloudflare
+
+
+Deploy lỗi
+
+=== A16 thiepbyhan-hoanglinh 01:14:28 ===
+=== 2026-12-24 01:14:30  thiepbyhan-hoanglinh ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-hoanglinh ...
+Created new document: https://drive.google.com/open?id=1WQjvHd65LJdqR9AwNthfVmMMkPXmzYHy6uM0fQ0c4Lg
+Created new script: https://script.google.com/d/1ZM-E53Ux8uGy38Sp9EczdzRJJBrj3mHq-Mn_ELjqwyZwkpyIZHEP-QQJ/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 1:41:10 AM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A16\sheets\thiepbyhan-hoanglinh/log.json
+Open https://script.google.com/d/1ZM-E53Ux8uGy38Sp9EczdzRJJBrj3mHq-Mn_ELjqwyZwkpyIZHEP-QQJ/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbw1xsE1qUjKF_WvywGswTBDEzL_jqPs2K61mp_nW5ke19DDXZzSj1YlsJ20HEjfqFQc/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-hoanglinh/public/index.html
+Ngày: Chủ Nhật, 21/02/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-hoanglinh
+Deploy ...
+Tạo project Cloudflare Pages thiepbyhan-hoanglinh ...
+
+ ⛅️ wrangler 4.176.0 (update available 4.177.0)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+✨ Successfully created the 'thiepbyhan-hoanglinh' project. It will be available at https://thiepbyhan-hoanglinh.pages.dev/ once you create your first deployment.
+To deploy a folder of assets, run 'wrangler pages deploy [directory]'.
+Notice to agents: this project was created directly on Cloudflare Pages because --force was set, bypassing delegation to Cloudflare Workers. This is the only time you need --force: this project now exists, so subsequent commands will run directly against Cloudflare Pages and will not be delegated to Cloudflare Workers. Do not pass --force on future commands.
+
+ ⛅️ wrangler 4.176.0 (update available 4.177.0)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+Uploading... (0/1)
+Uploading... (1/1)
+✨ Success! Uploaded 1 files (2.49 sec)
+
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://622fef48.thiepbyhan-hoanglinh.pages.dev
+
+Link thiệp: https://thiepbyhan-hoanglinh.pages.dev
+
+{
+  "name": "thiepbyhan-hoanglinh",
+  "web": "https://thiepbyhan-hoanglinh.pages.dev",
+  "daDeploy": true,
+  "sheet": "https://docs.google.com/spreadsheets/d/1WQjvHd65LJdqR9AwNthfVmMMkPXmzYHy6uM0fQ0c4Lg/edit",
+  "script": "https://script.google.com/d/1ZM-E53Ux8uGy38Sp9EczdzRJJBrj3mHq-Mn_ELjqwyZwkpyIZHEP-QQJ/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbw1xsE1qUjKF_WvywGswTBDEzL_jqPs2K61mp_nW5ke19DDXZzSj1YlsJ20HEjfqFQc/exec",
+  "file": "output/thiepbyhan-hoanglinh/public/index.html",
+  "luc": "01:41:47 24/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

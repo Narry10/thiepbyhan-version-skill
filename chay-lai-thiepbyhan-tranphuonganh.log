@@ -1,0 +1,58 @@
+=== 2026-12-24 01:42:47  thiepbyhan-tranphuonganh ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 1:42:57 AM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbzPKezTONwnQNLgrln7KsRKRc3LqrfrZZijsbAwHTl4FbwqWyp05FIRhS36Q6vF-xcV @2
+Đã ghi D:\Thiepbyhan\Version-A10\sheets\thiepbyhan-tranphuonganh/log.json
+Open https://script.google.com/d/1gz8QlgQWe6Pg3ATMuoJ6VFE0Sdkqa6Rqjgxnbb9P1MYSHqdsd8K4avPS/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzPKezTONwnQNLgrln7KsRKRc3LqrfrZZijsbAwHTl4FbwqWyp05FIRhS36Q6vF-xcV/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã thêm nhạc: khach/thiepbyhan-tranphuonganh/nhac.mp3
+Đã tạo output/thiepbyhan-tranphuonganh/public/index.html
+Ngày: Thứ Bảy, 23/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-tranphuonganh
+Deploy ...
+
+ ⛅️ wrangler 4.176.0 (update available 4.177.0)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUSE `cf`, THE CLOUDFLARE CLI[0m
+
+  `cf` 1.0 is now Cloudflare's recommended default CLI.
+  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.
+  For Workers, `cf` offers typed configuration and reusable builds.
+  
+  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).
+  Each option requires explicit user approval before running or installing `cf` or changing the project.
+  Read the docs at [4mhttps://developers.cloudflare.com/cf/[0m
+  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.
+
+
+Uploading... (0/1)
+Uploading... (1/1)
+✨ Success! Uploaded 1 files (1.73 sec)
+
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://c8fc7d5b.thiepbyhan-tranphuonganh.pages.dev
+
+Link thiệp: https://thiepbyhan-tranphuonganh.pages.dev
+
+{
+  "name": "thiepbyhan-tranphuonganh",
+  "web": "https://thiepbyhan-tranphuonganh.pages.dev",
+  "daDeploy": true,
+  "sheet": "https://docs.google.com/spreadsheets/d/1kNwHa4ElpwbGXyEYYgp27-nX_35JgWrFMn-UtHX260Q/edit",
+  "script": "https://script.google.com/d/1gz8QlgQWe6Pg3ATMuoJ6VFE0Sdkqa6Rqjgxnbb9P1MYSHqdsd8K4avPS/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzPKezTONwnQNLgrln7KsRKRc3LqrfrZZijsbAwHTl4FbwqWyp05FIRhS36Q6vF-xcV/exec",
+  "file": "output/thiepbyhan-tranphuonganh/public/index.html",
+  "luc": "01:43:23 24/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
