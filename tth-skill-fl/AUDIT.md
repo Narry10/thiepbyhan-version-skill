@@ -30,3 +30,12 @@ Bản đóng gói ngày 21/12/2026. Chỉ điều chỉnh bản sao trong tth-sk
 Chưa xác minh bằng tài khoản của người nhận hoặc kiểm tra trực quan mọi biến thể trên điện thoại. Cần kiểm tra tên dài ở A07 và A09, vị trí form của HTML custom, quyền Google, nhạc và bản đồ trước bàn giao. Chỉ sử dụng ảnh, font, nhạc và tài nguyên mà bạn được phép phân phối.
 
 Khi gửi lại, nên dùng ZIP ban đầu. Sau khi vận hành, cả cấu hình khách, HTML, bản xem thử và log đều có thể chứa dữ liệu cá nhân. File .gitignore không lọc file khi nén thủ công.
+
+## Bổ sung A13–A16 (23/12/2026)
+
+- Thêm bốn mẫu A13, A14, A15, A16, mỗi mẫu gồm index.html (template), config.json demo, build.sh, tao-thiep.sh. `gen.cjs` và `test.cjs` đã nhận thêm bốn mẫu.
+- Bản gốc A13 có nút "Sao chép lời xác nhận" và đoạn JS của nó bị nhân bản hàng chục lần, đã gỡ. Form các mẫu này gửi vào Sheet qua `SHEET_URL` và có vòng quay trên nút Xác nhận.
+- A15 và A16 có lịch tự tính theo `NGAY` thay vì cố định tháng 12/2026.
+- `build.sh` của bốn mẫu có cùng chỉnh sửa như A12 trong bộ này: kiểm tra `MAPS_URL`, thư mục `preview/` khi `TTH_PREVIEW`.
+- Đã chạy `node test.cjs`: cả bốn mẫu build ngoại tuyến, thay nhạc riêng, không còn ô `{{...}}`, script nhúng không lỗi cú pháp. Chưa kiểm tra bằng tài khoản thật và chưa xem trên điện thoại thật.
+- Chưa đồng bộ bản A12 mới nhất (bướm 3D, tùy chọn `BAY`) vào bộ này, A12 ở đây vẫn là bản cũ.

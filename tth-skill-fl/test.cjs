@@ -6,7 +6,7 @@ const put=(f,s)=>{const dest=path.join(tmp,f);fs.mkdirSync(path.dirname(dest),{r
 const read=f=>fs.readFileSync(path.join(tmp,f),'utf8');
 const src=f=>fs.readFileSync(path.join(__dirname,f));
 const copy=f=>put(f,src(f));
-const list=['A07','A09','A10','A11','A12'];
+const list=['A07','A09','A10','A11','A12','A13','A14','A15','A16'];
 try{
   for(const f of ['gen.cjs','deploy-cf.sh','settings.json','scripts/Code.gs','scripts/appsscript.json','scripts/tao-sheet.sh','scripts/tao-project.sh','Version-A10/BaseMusic.mp3','Version-Normal/scripts/html.cjs','Version-Normal/scripts/rsvp.html','Version-Normal/scripts/submit.html','Version-Normal/demo-normal/index.html'])copy(f);
   for(const v of list)for(const f of ['index.html','build.sh','config.json'])copy('Version-'+v+'/'+f);

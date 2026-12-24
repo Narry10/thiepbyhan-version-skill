@@ -27,7 +27,7 @@ function generate(args) {
   const options=tail.filter(a=>a.startsWith('--'));
   const files=tail.filter(a=>!a.startsWith('--'));
   const normal=model==='Normal';
-  if (!['A07','A09','A10','A11','A12','Normal'].includes(model) ||
+  if (!['A07','A09','A10','A11','A12','A13','A14','A15','A16','Normal'].includes(model) ||
       options.some(o=>!['--preview','--check','--deploy','--cf','--firebase'].includes(o)) ||
       files.length>1 || (normal&&!files.length) ||
       (options.includes('--firebase')&&options.includes('--cf')) ||

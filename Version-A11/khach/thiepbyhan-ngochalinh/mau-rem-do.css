@@ -1,0 +1,4 @@
+/* rèm: xanh -> đỏ nhung */
+.rem .fr{filter:grayscale(1) brightness(.42) contrast(1.35) sepia(1) hue-rotate(-50deg) saturate(3.8)}
+.rem .tp{filter:grayscale(1) brightness(.5) contrast(1.25) sepia(1) hue-rotate(-50deg) saturate(3.4)}
+.rem .bk{filter:grayscale(1) brightness(.3) contrast(1.25) sepia(1) hue-rotate(-50deg) saturate(3.8)}

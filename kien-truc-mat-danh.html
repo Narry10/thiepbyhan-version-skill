@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiến trúc hệ thống store web (bản mật danh)</title>
+<meta name="claude:search" content="Sơ đồ kiến trúc một hệ thống tạo store web tĩnh: xưởng dựng store trên máy, kho hosting tĩnh, sổ nhận xác nhận và luồng của khách mời. Các thành phần dùng mật danh. Gồm hai sơ đồ và bảng giải nghĩa.">
+<style>
+:root{color-scheme:light dark;--bg:#faf8f5;--fg:#2b2a33;--mut:#6b6875;--line:#cfc9d6;--card:#fff;--a:#b4506b;--b:#2f7d8c;--c:#b0832b}
+@media (prefers-color-scheme:dark){:root{--bg:#17161c;--fg:#ece9f1;--mut:#a29eae;--line:#3b3846;--card:#201f27;--a:#e58aa4;--b:#6cc0cf;--c:#e0b85e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:34px 0 10px}
+.sub{color:var(--mut);margin:0 0 18px}
+figure{margin:14px 0;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+figure svg{display:block;width:100%;height:auto;color:var(--fg)}
+figcaption{color:var(--mut);font-size:14px;padding:8px 6px 2px}
+svg text{font-family:system-ui,"Segoe UI",Roboto,sans-serif;fill:currentColor}
+.zone{fill:none;stroke:var(--line);stroke-width:1.5;stroke-dasharray:6 5}
+.zl{font-size:12px;font-weight:700;letter-spacing:.08em;fill:var(--mut)}
+.bx{fill:var(--card);stroke:currentColor;stroke-width:1.4}
+.bxa{fill:var(--card);stroke:var(--a);stroke-width:2}
+.bxb{fill:var(--card);stroke:var(--b);stroke-width:2}
+.bxc{fill:var(--card);stroke:var(--c);stroke-width:2}
+.t1{font-size:13px;font-weight:700}.t2{font-size:11.5px;fill:var(--mut)!important}
+.ar{stroke:currentColor;stroke-width:1.5;fill:none}
+.ar.p{stroke:var(--a)}.ar.d{stroke-dasharray:5 4}
+.n{fill:var(--a)}.nt{font-size:12px;font-weight:700;fill:#fff!important;text-anchor:middle}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:15px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{background:color-mix(in srgb,var(--fg) 6%,transparent);font-size:13px;letter-spacing:.04em}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;white-space:nowrap;color:var(--a)}
+ol.leg{padding-left:0;list-style:none;margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 18px}
+ol.leg li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+ol.leg b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--a);color:#fff;display:grid;place-items:center;font-size:13px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:720px){.two{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}.card h3{margin:0 0 6px;font-size:16px}.card ul{margin:0;padding-left:20px}
+.note{color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Kiến trúc hệ thống store web</h1>
+<p class="sub">Mỗi khách một store, một sổ nhận xác nhận, không có máy chủ riêng. Tên thật của dịch vụ, tài khoản và khách đã thay bằng mật danh.</p>
+
+<h2>1. Bức tranh chung</h2>
+<figure>
+<svg viewBox="0 0 990 540" role="img" aria-label="Xưởng trên máy dựng mỗi khách thành một file HTML, đẩy lên Kho hosting tĩnh và tạo một Sổ nhận xác nhận riêng. Khách mời mở store từ Kho và gửi xác nhận vào Sổ, chủ store đọc Sổ.">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+<marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--a)"/></marker>
+</defs>
+<!-- vùng -->
+<rect class="zone" x="8" y="34" width="372" height="496" rx="14"/><text class="zl" x="22" y="26">XƯỞNG · máy vận hành</text>
+<rect class="zone" x="408" y="34" width="262" height="496" rx="14"/><text class="zl" x="422" y="26">ĐÁM MÂY · không máy chủ</text>
+<rect class="zone" x="698" y="34" width="284" height="496" rx="14"/><text class="zl" x="712" y="26">NGƯỜI DÙNG</text>
+<!-- xưởng -->
+<rect class="bxb" x="30" y="58" width="320" height="52" rx="10"/><text class="t1" x="44" y="80">THỢ · trợ lý AI</text><text class="t2" x="44" y="98">đọc sổ tay hướng dẫn, nhận đơn, chạy lệnh</text>
+<rect class="bxb" x="30" y="140" width="320" height="52" rx="10"/><text class="t1" x="44" y="162">LỆNH TỔNG · Tạo web store</text><text class="t2" x="44" y="180">kiểm tra → tạo Sổ → đúc → đẩy lên Kho → ghi nhật ký</text>
+<rect class="bx" x="30" y="226" width="150" height="66" rx="10"/><text class="t1" x="42" y="248">KHUÔN ×10</text><text class="t2" x="42" y="266">mẫu thiết kế</text><text class="t2" x="42" y="282">có ô trống {{...}}</text>
+<rect class="bx" x="200" y="226" width="150" height="66" rx="10"/><text class="t1" x="212" y="248">HỒ SƠ KHÁCH</text><text class="t2" x="212" y="266">config.json</text><text class="t2" x="212" y="282">ảnh · nhạc (tuỳ chọn)</text>
+<rect class="bxb" x="30" y="326" width="320" height="52" rx="10"/><text class="t1" x="44" y="348">MÁY ĐÚC · build.sh</text><text class="t2" x="44" y="366">điền chữ vào khuôn, nhúng ảnh/nhạc/font, ra 1 file</text>
+<rect class="bxa" x="30" y="412" width="320" height="70" rx="10"/><text class="t1" x="44" y="434">STORE THÀNH PHẨM</text><text class="t2" x="44" y="452">1 file HTML tự chứa, khoảng 1–3 MB</text><text class="t2" x="44" y="469">kèm link Sổ của đúng khách đó</text>
+<path class="ar" d="M190 110V140" marker-end="url(#ah)"/>
+<path class="ar d" d="M30 166H18V352H30" marker-end="url(#ah)"/>
+<path class="ar" d="M105 292V326" marker-end="url(#ah)"/><path class="ar" d="M275 292V326" marker-end="url(#ah)"/>
+<path class="ar" d="M190 378V412" marker-end="url(#ah)"/>
+<!-- đám mây -->
+<rect class="bxc" x="430" y="74" width="218" height="150" rx="12"/><text class="t1" x="444" y="98">SỔ · mỗi khách 1 sổ</text>
+<text class="t2" x="444" y="118">bảng tính + script nhỏ</text><text class="t2" x="444" y="136">nhận tên, đến/không, lời nhắn</text><text class="t2" x="444" y="154">ghi thêm 1 dòng mỗi lần gửi</text>
+<rect x="444" y="168" width="190" height="40" rx="8" fill="none" stroke="var(--c)" stroke-dasharray="4 3"/><text class="t2" x="454" y="185">chung 1 tài khoản cho mọi Sổ</text><text class="t2" x="454" y="200">sổ mới: bấm Cho phép 1 lần</text>
+<rect class="bxa" x="430" y="318" width="218" height="190" rx="12"/><text class="t1" x="444" y="342">KHO · hosting tĩnh (CDN)</text>
+<text class="t2" x="444" y="362">mỗi khách 1 dự án = 1 địa chỉ</text><text class="t2" x="444" y="380">&lt;mã-khách&gt;.&lt;kho&gt;</text>
+<rect x="444" y="396" width="56" height="30" rx="7" fill="none" stroke="var(--a)"/><text class="t2" x="456" y="416">TK-1</text>
+<rect x="508" y="396" width="56" height="30" rx="7" fill="none" stroke="var(--a)"/><text class="t2" x="520" y="416">TK-2</text>
+<rect x="572" y="396" width="56" height="30" rx="7" fill="none" stroke="var(--a)"/><text class="t2" x="584" y="416">TK-3</text>
+<text class="t2" x="444" y="450">3 tài khoản hosting, mỗi lần chỉ</text><text class="t2" x="444" y="467">đăng nhập 1 cái. Sửa đơn cũ phải</text><text class="t2" x="444" y="484">vào đúng tài khoản chứa nó.</text>
+<!-- người dùng -->
+<rect class="bx" x="720" y="74" width="240" height="84" rx="12"/><text class="t1" x="736" y="98">CHỦ STORE</text><text class="t2" x="736" y="118">mở Sổ xem ai đến, ai nhắn gì</text><text class="t2" x="736" y="136">không cần biết kỹ thuật</text>
+<rect class="bx" x="720" y="318" width="240" height="100" rx="12"/><text class="t1" x="736" y="342">KHÁCH MỜI · điện thoại</text><text class="t2" x="736" y="362">mở link, xem store, nghe nhạc</text><text class="t2" x="736" y="380">điền form xác nhận tham dự</text><text class="t2" x="736" y="398">(5–30 người mỗi store)</text>
+<!-- mũi tên liên vùng -->
+<path class="ar p" d="M350 166H430" marker-end="url(#ahp)"/><circle class="n" cx="390" cy="152" r="11"/><text class="nt" x="390" y="156">1</text>
+<path class="ar p" d="M350 447H430" marker-end="url(#ahp)"/><circle class="n" cx="390" cy="433" r="11"/><text class="nt" x="390" y="437">2</text>
+<path class="ar" d="M720 400H648" marker-end="url(#ah)"/><circle class="n" cx="684" cy="386" r="11"/><text class="nt" x="684" y="390">3</text>
+<path class="ar" d="M840 318V196H648" marker-end="url(#ah)"/><circle class="n" cx="840" cy="262" r="11"/><text class="nt" x="840" y="266">4</text>
+<path class="ar d" d="M720 116H648" marker-end="url(#ah)"/><circle class="n" cx="684" cy="102" r="11"/><text class="nt" x="684" y="106">5</text>
+</svg>
+<figcaption>Hai nửa tách biệt: nửa trái chỉ chạy lúc dựng store, nửa phải chạy mỗi khi có người mở store. Sau khi store lên Kho, Xưởng tắt đi store vẫn sống.</figcaption>
+</figure>
+<ol class="leg">
+<li><b>1</b><span>Lệnh tổng tạo Sổ cho khách và lấy link nhận dữ liệu, link này được đúc vào store.</span></li>
+<li><b>2</b><span>Store thành phẩm được đẩy lên Kho, ra địa chỉ riêng của khách.</span></li>
+<li><b>3</b><span>Khách mời mở địa chỉ: tải đúng 1 file, không gọi dịch vụ nào khác để xem store.</span></li>
+<li><b>4</b><span>Khách bấm Xác nhận: trình duyệt gửi tên, đến/không, lời nhắn thẳng vào Sổ.</span></li>
+<li><b>5</b><span>Chủ store mở Sổ để xem danh sách (nét đứt: không đi qua store).</span></li>
+</ol>
+
+<h2>2. Quy trình dựng một store mới</h2>
+<figure>
+<svg viewBox="0 0 990 150" role="img" aria-label="Bảy bước từ nhận thông tin khách đến báo link và bước cho phép của chủ Sổ">
+<defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<g>
+<rect class="bxb" x="6" y="30" width="124" height="86" rx="10"/><text class="t1" x="16" y="54">① Nhận đơn</text><text class="t2" x="16" y="74">tên, ngày, giờ,</text><text class="t2" x="16" y="90">nơi tổ chức</text>
+<rect class="bxb" x="152" y="30" width="124" height="86" rx="10"/><text class="t1" x="162" y="54">② Hồ sơ</text><text class="t2" x="162" y="74">viết config,</text><text class="t2" x="162" y="90">thêm ảnh, nhạc</text>
+<rect class="bxb" x="298" y="30" width="124" height="86" rx="10"/><text class="t1" x="308" y="54">③ Kiểm tra</text><text class="t2" x="308" y="74">thiếu gì, ngày</text><text class="t2" x="308" y="90">sai thì dừng</text>
+<rect class="bxc" x="444" y="30" width="124" height="86" rx="10"/><text class="t1" x="454" y="54">④ Tạo Sổ</text><text class="t2" x="454" y="74">sổ + script,</text><text class="t2" x="454" y="90">lấy link nhận</text>
+<rect class="bxb" x="590" y="30" width="124" height="86" rx="10"/><text class="t1" x="600" y="54">⑤ Đúc store</text><text class="t2" x="600" y="74">khuôn + hồ sơ</text><text class="t2" x="600" y="90">→ 1 file HTML</text>
+<rect class="bxa" x="736" y="30" width="124" height="86" rx="10"/><text class="t1" x="746" y="54">⑥ Đưa lên Kho</text><text class="t2" x="746" y="74">đúng tài khoản,</text><text class="t2" x="746" y="90">so bản live</text>
+<rect class="bx" x="882" y="30" width="104" height="86" rx="10"/><text class="t1" x="892" y="54">⑦ Bàn giao</text><text class="t2" x="892" y="74">báo link,</text><text class="t2" x="892" y="90">bấm Cho phép</text>
+</g>
+<path class="ar" d="M130 73H152" marker-end="url(#a2)"/><path class="ar" d="M276 73H298" marker-end="url(#a2)"/><path class="ar" d="M422 73H444" marker-end="url(#a2)"/><path class="ar" d="M568 73H590" marker-end="url(#a2)"/><path class="ar" d="M714 73H736" marker-end="url(#a2)"/><path class="ar" d="M860 73H882" marker-end="url(#a2)"/>
+</svg>
+<figcaption>Bước ③ chạy trước mọi thứ có tác dụng thật: config sai thì chưa tạo gì trên đám mây. Bước ④–⑥ gộp trong một lệnh. Bước ⑦ là việc duy nhất cần người.</figcaption>
+</figure>
+
+<h2>3. Bảng mật danh</h2>
+<table>
+<thead><tr><th>MẬT DANH</th><th>LÀ GÌ</th><th>GHI CHÚ</th></tr></thead>
+<tbody>
+<tr><td>Xưởng</td><td>máy tính vận hành, chứa mã nguồn các mẫu</td><td>không phải máy chủ, tắt máy store vẫn chạy</td></tr>
+<tr><td>Khuôn</td><td>một mẫu thiết kế store (khoảng 10 mẫu)</td><td>file HTML có ô trống, mỗi khuôn có bộ ghép riêng</td></tr>
+<tr><td>Hồ sơ khách</td><td>thông tin + ảnh + nhạc của một khách</td><td>một thư mục nhỏ, đặt tên theo mã khách</td></tr>
+<tr><td>Máy đúc</td><td>script ghép hồ sơ vào khuôn</td><td>ra đúng 1 file HTML, không cần thư viện ngoài</td></tr>
+<tr><td>Lệnh tổng</td><td>script chạy cả chuỗi 4 bước</td><td>chạy lại cùng mã thì dùng lại đúng Sổ và Kho cũ</td></tr>
+<tr><td>Kho</td><td>dịch vụ hosting tĩnh có CDN</td><td>mỗi khách một dự án; hạn mức số dự án theo tài khoản</td></tr>
+<tr><td>TK-1/2/3</td><td>ba tài khoản của Kho</td><td>store ở tài khoản nào thì chỉ sửa được ở tài khoản đó</td></tr>
+<tr><td>Sổ</td><td>bảng tính + script nhận dữ liệu</td><td>mỗi khách một sổ; dùng chung một tài khoản</td></tr>
+<tr><td>Thợ</td><td>trợ lý AI</td><td>làm theo sổ tay hướng dẫn, chỉ hỏi khi thiếu thông tin</td></tr>
+</tbody>
+</table>
+
+<h2>4. Vì sao thiết kế như vậy</h2>
+<div class="two">
+<div class="card"><h3>Điểm mạnh</h3><ul>
+<li>Store là file tĩnh nên tải nhanh, chịu tải lớn, chi phí gần như bằng 0.</li>
+<li>Không có cơ sở dữ liệu hay máy chủ để bảo trì.</li>
+<li>Mỗi khách tách riêng: lỗi hay lộ dữ liệu ở khách này không lan sang khách khác.</li>
+<li>Thêm mẫu mới là thêm một khuôn, không đụng khuôn cũ.</li>
+<li>Gen cả đơn bằng một lệnh, AI làm được.</li>
+</ul></div>
+<div class="card"><h3>Giới hạn cần biết</h3><ul>
+<li>Mỗi store nặng 1–3 MB vì nhúng sẵn ảnh, nhạc, font.</li>
+<li>Kho giới hạn số dự án mỗi tài khoản, nên phải dùng nhiều tài khoản.</li>
+<li>Sổ mới phải được bấm Cho phép một lần, chưa bấm thì khách gửi không được.</li>
+<li>Sửa tay trong store bị ghi đè nếu đúc lại từ khuôn.</li>
+<li>Cần kiểm tra tay trên điện thoại thật trước khi bàn giao.</li>
+</ul></div>
+</div>
+<p class="note">Trang này cố ý không ghi tên dịch vụ, tên tài khoản, email, mã định danh, địa chỉ hay tên khách thật. Muốn chia sẻ rộng hơn thì giữ nguyên cách đặt tên như trên.</p>
+</main>
+</body>
+</html>

@@ -54,7 +54,7 @@ node gen.cjs A11 khach/thiep-mai-an/config.json
 node gen.cjs A11 khach/thiep-mai-an/config.json --deploy
 ```
 
-Đổi A11 thành A07, A09, A10 hoặc A12 để dùng mẫu khác. Có thể chạy từ Git Bash bằng `sh Version-A11/tao-thiep.sh khach/thiep-mai-an/config.json --cf --deploy`. Mặc định dùng Cloudflare Pages. Không đưa file trong `preview/` lên mạng.
+Đổi A11 thành A07, A09, A10, A12, A13, A14, A15 hoặc A16 để dùng mẫu khác. Có thể chạy từ Git Bash bằng `sh Version-A11/tao-thiep.sh khach/thiep-mai-an/config.json --cf --deploy`. Mặc định dùng Cloudflare Pages. Không đưa file trong `preview/` lên mạng.
 
 ### Các trường cấu hình
 
@@ -79,6 +79,10 @@ node gen.cjs A11 khach/thiep-mai-an/config.json --deploy
 | A10 | Dùng `BaseMusic.mp3` khi không có nhạc riêng. |
 | A11 | LOI_CAM_ON thay lời dưới phần liên hệ. Dùng `\n` trong JSON để chia đoạn. Để trống để giữ lời mẫu. |
 | A12 | `anh1` ở phần liên hệ, `anh2` cạnh form. Tự ẩn khi thiếu ảnh. Đổi nhạc riêng sẽ ẩn liên kết bài mặc định. |
+| A13 | Mẫu rèm kéo mở, mèo. `TEN_NGAN` (tùy chọn) là chữ trong "Gọi cho ...", trống thì lấy từ cuối `TEN_GOI`. Chưa có ảnh riêng. |
+| A14 | Khung hoa hồng, bướm. Cỡ chữ tên trang đầu tự co theo độ dài `HO_TEN`. Chưa có ảnh riêng. |
+| A15 | Nàng tiên xanh. Lịch Save the Date tự tính theo `NGAY`; buổi (sáng, trưa, chiều, tối) lấy từ giờ đầu của `GIO`, nên để `GIO` bắt đầu bằng số giờ. Chưa có ảnh riêng. |
+| A16 | Công chúa hồng, lịch trái tim, tuần bắt đầu T2. Không có mục liên hệ nên `SDT` không hiện trên thiệp, vẫn phải điền. Chưa có ảnh riêng. |
 
 A07 và A12 nhận ảnh WebP, PNG, JPG, JPEG với đuôi chữ thường, ví dụ `anh1.webp` và `anh2.png`. A09, A11 và A12 có nhạc nhúng sẵn. File nhạc riêng được nhúng nguyên bài, nên cắt trước nếu cần đúng thời lượng.
 
