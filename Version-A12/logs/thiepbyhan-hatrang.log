@@ -1,0 +1,38 @@
+=== 2026-12-25 14:32:54  thiepbyhan-hatrang ===
+[1/4] Kiểm tra config
+Không có khach/thiepbyhan-hatrang/anh1.* -> ẩn ảnh 1
+Không có khach/thiepbyhan-hatrang/anh2.* -> ẩn ảnh 2
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 2:33:23 PM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbzyybmBYggJPtnN2njr8aLkbMA4HsQwzGRVkUJohe7MeJRVr4gjaIJQqxWEfwtPOEiYvQ @2
+Đã ghi D:\Thiepbyhan\Version-A12\sheets\thiepbyhan-hatrang/log.json
+Open https://script.google.com/d/1J4D4BGclb5Cp2LuBpxdBnlrRlEEm_9wQPxZCPGV0LhCSYPBb9ELt3qfV/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzyybmBYggJPtnN2njr8aLkbMA4HsQwzGRVkUJohe7MeJRVr4gjaIJQqxWEfwtPOEiYvQ/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Không có khach/thiepbyhan-hatrang/anh1.* -> ẩn ảnh 1
+Không có khach/thiepbyhan-hatrang/anh2.* -> ẩn ảnh 2
+Đã thay nhạc riêng
+Đã tạo output/thiepbyhan-hatrang/public/index.html
+Ngày: Thứ Sáu, 01/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-hatrang
+
+{
+  "name": "thiepbyhan-hatrang",
+  "web": "https://thiepbyhan-hatrang.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1FyBDFcFSBD443vBBp_6l2uZRxE8-hw1t-qUkr7SLIGk/edit",
+  "script": "https://script.google.com/d/1J4D4BGclb5Cp2LuBpxdBnlrRlEEm_9wQPxZCPGV0LhCSYPBb9ELt3qfV/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzyybmBYggJPtnN2njr8aLkbMA4HsQwzGRVkUJohe7MeJRVr4gjaIJQqxWEfwtPOEiYvQ/exec",
+  "file": "output/thiepbyhan-hatrang/public/index.html",
+  "luc": "14:33:52 25/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

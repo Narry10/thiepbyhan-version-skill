@@ -1,0 +1,36 @@
+/* đổi tone sang đỏ đậm #870017 theo màu khách chọn */
+:root{--rose:#870017;--ink:#4a1a22;--blue:#ecc3c9;--blued:#7a1f2e;--pink:#f6d5d9}
+[fill="#c4d8e7" i]{fill:#fbefc6}[stroke="#c4d8e7" i]{stroke:#fbefc6}[stop-color="#c4d8e7" i]{stop-color:#fbefc6}
+[fill="#86a5bd" i]{fill:#e2c47c}[stroke="#86a5bd" i]{stroke:#e2c47c}[stop-color="#86a5bd" i]{stop-color:#e2c47c}
+[fill="#9ab6cb" i]{fill:#efd894}[stroke="#9ab6cb" i]{stroke:#efd894}[stop-color="#9ab6cb" i]{stop-color:#efd894}
+[fill="#7795ad" i]{fill:#cdab5f}[stroke="#7795ad" i]{stroke:#cdab5f}[stop-color="#7795ad" i]{stop-color:#cdab5f}
+[fill="#5c7b94" i]{fill:#a9823f}[stroke="#5c7b94" i]{stroke:#a9823f}[stop-color="#5c7b94" i]{stop-color:#a9823f}
+[fill="#e8f1f7" i]{fill:#fffaf0}[stroke="#e8f1f7" i]{stroke:#fffaf0}[stop-color="#e8f1f7" i]{stop-color:#fffaf0}
+[fill="#c9d7e2" i]{fill:#9b1b30}[stroke="#c9d7e2" i]{stroke:#9b1b30}[stop-color="#c9d7e2" i]{stop-color:#9b1b30}
+[fill="#d5e4ef" i]{fill:#b5384c}[stroke="#d5e4ef" i]{stroke:#b5384c}[stop-color="#d5e4ef" i]{stop-color:#b5384c}
+[fill="#33475a" i]{fill:#4a0a14}[stroke="#33475a" i]{stroke:#4a0a14}[stop-color="#33475a" i]{stop-color:#4a0a14}
+[fill="#41566a" i]{fill:#5c1220}[stroke="#41566a" i]{stroke:#5c1220}[stop-color="#41566a" i]{stop-color:#5c1220}
+[fill="#56708a" i]{fill:#7a2030}[stroke="#56708a" i]{stroke:#7a2030}[stop-color="#56708a" i]{stop-color:#7a2030}
+[fill="#647f99" i]{fill:#8a2a3a}[stroke="#647f99" i]{stroke:#8a2a3a}[stop-color="#647f99" i]{stop-color:#8a2a3a}
+[fill="#f9e0dc" i]{fill:#c8485a}[stroke="#f9e0dc" i]{stroke:#c8485a}[stop-color="#f9e0dc" i]{stop-color:#c8485a}
+[fill="#f7dbd6" i]{fill:#c24456}[stroke="#f7dbd6" i]{stroke:#c24456}[stop-color="#f7dbd6" i]{stop-color:#c24456}
+[fill="#f8dbd6" i]{fill:#c24456}[stroke="#f8dbd6" i]{stroke:#c24456}[stop-color="#f8dbd6" i]{stop-color:#c24456}
+[fill="#f6dcd9" i]{fill:#c24456}[stroke="#f6dcd9" i]{stroke:#c24456}[stop-color="#f6dcd9" i]{stop-color:#c24456}
+[fill="#f4d2cc" i]{fill:#b83c4e}[stroke="#f4d2cc" i]{stroke:#b83c4e}[stop-color="#f4d2cc" i]{stop-color:#b83c4e}
+[fill="#f3cfc9" i]{fill:#b63a4c}[stroke="#f3cfc9" i]{stroke:#b63a4c}[stop-color="#f3cfc9" i]{stop-color:#b63a4c}
+[fill="#f1cbc5" i]{fill:#b03447}[stroke="#f1cbc5" i]{stroke:#b03447}[stop-color="#f1cbc5" i]{stop-color:#b03447}
+[fill="#e9b5af" i]{fill:#a02a3c}[stroke="#e9b5af" i]{stroke:#a02a3c}[stop-color="#e9b5af" i]{stop-color:#a02a3c}
+[fill="#e6b3ad" i]{fill:#9c2638}[stroke="#e6b3ad" i]{stroke:#9c2638}[stop-color="#e6b3ad" i]{stop-color:#9c2638}
+[fill="#dba79f" i]{fill:#8f2133}[stroke="#dba79f" i]{stroke:#8f2133}[stop-color="#dba79f" i]{stop-color:#8f2133}
+[fill="#d9958e" i]{fill:#8a1c2e}[stroke="#d9958e" i]{stroke:#8a1c2e}[stop-color="#d9958e" i]{stop-color:#8a1c2e}
+[fill="#c98580" i]{fill:#7d1828}[stroke="#c98580" i]{stroke:#7d1828}[stop-color="#c98580" i]{stop-color:#7d1828}
+[fill="#c27d76" i]{fill:#74142a}[stroke="#c27d76" i]{stroke:#74142a}[stop-color="#c27d76" i]{stop-color:#74142a}
+[fill="#a06a61" i]{fill:#870017}[stroke="#a06a61" i]{stroke:#870017}[stop-color="#a06a61" i]{stop-color:#870017}
+[fill="#6b524d" i]{fill:#4a1a22}[stroke="#6b524d" i]{stroke:#4a1a22}[stop-color="#6b524d" i]{stop-color:#4a1a22}
+.back{background:#9c2638}
+.petal{background:linear-gradient(135deg,#fff6,#c24456aa)}
+.controls button{color:#7a1f2e}
+meta{}
+/* form xác nhận: chữ "Xác nhận tham dự" bên trái, ảnh người bên phải (không bị cắt mép) */
+.rhead{flex-direction:row-reverse;margin:0 6px 0 8px}
+.rhead h2{text-align:left;margin-right:auto}

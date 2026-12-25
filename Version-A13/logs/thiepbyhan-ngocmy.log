@@ -1,0 +1,202 @@
+=== 2026-12-25 00:56:30  thiepbyhan-ngocmy ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-ngocmy ...
+Created new document: https://drive.google.com/open?id=1OlcxNiLT-z0fyOXs-X38bfghgCDy7gQ8rVk5neBfoeg
+Created new script: https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 12:56:55 AM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A13\sheets\thiepbyhan-ngocmy/log.json
+Open https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-ngocmy/public/index.html
+Ngày: Thứ Sáu, 01/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-ngocmy
+
+{
+  "name": "thiepbyhan-ngocmy",
+  "web": "https://thiepbyhan-ngocmy.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1OlcxNiLT-z0fyOXs-X38bfghgCDy7gQ8rVk5neBfoeg/edit",
+  "script": "https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec",
+  "file": "output/thiepbyhan-ngocmy/public/index.html",
+  "luc": "00:57:05 25/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
+=== 2026-12-25 04:59:23  thiepbyhan-ngocmy ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 5:00:07 AM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t @2
+Đã ghi D:\Thiepbyhan\Version-A13\sheets\thiepbyhan-ngocmy/log.json
+Open https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-ngocmy/public/index.html
+Ngày: Thứ Sáu, 01/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-ngocmy
+
+{
+  "name": "thiepbyhan-ngocmy",
+  "web": "https://thiepbyhan-ngocmy.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1OlcxNiLT-z0fyOXs-X38bfghgCDy7gQ8rVk5neBfoeg/edit",
+  "script": "https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec",
+  "file": "output/thiepbyhan-ngocmy/public/index.html",
+  "luc": "05:00:16 25/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
+=== 2026-12-25 14:43:11  thiepbyhan-ngocmy ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 2:43:36 PM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t @3
+Đã ghi D:\Thiepbyhan\Version-A13\sheets\thiepbyhan-ngocmy/log.json
+Open https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-ngocmy/public/index.html
+Ngày: Thứ Sáu, 01/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-ngocmy
+
+{
+  "name": "thiepbyhan-ngocmy",
+  "web": "https://thiepbyhan-ngocmy.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1OlcxNiLT-z0fyOXs-X38bfghgCDy7gQ8rVk5neBfoeg/edit",
+  "script": "https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec",
+  "file": "output/thiepbyhan-ngocmy/public/index.html",
+  "luc": "14:44:01 25/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
+=== 2026-12-25 14:49:04  thiepbyhan-ngocmy ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 2:49:20 PM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t @4
+Đã ghi D:\Thiepbyhan\Version-A13\sheets\thiepbyhan-ngocmy/log.json
+Open https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-ngocmy/public/index.html
+Ngày: Thứ Sáu, 01/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-ngocmy
+
+{
+  "name": "thiepbyhan-ngocmy",
+  "web": "https://thiepbyhan-ngocmy.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1OlcxNiLT-z0fyOXs-X38bfghgCDy7gQ8rVk5neBfoeg/edit",
+  "script": "https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec",
+  "file": "output/thiepbyhan-ngocmy/public/index.html",
+  "luc": "14:49:38 25/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
+=== 2026-12-25 14:50:03  thiepbyhan-ngocmy ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 2:50:18 PM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t @5
+Đã ghi D:\Thiepbyhan\Version-A13\sheets\thiepbyhan-ngocmy/log.json
+Open https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-ngocmy/public/index.html
+Ngày: Thứ Sáu, 01/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-ngocmy
+
+{
+  "name": "thiepbyhan-ngocmy",
+  "web": "https://thiepbyhan-ngocmy.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1OlcxNiLT-z0fyOXs-X38bfghgCDy7gQ8rVk5neBfoeg/edit",
+  "script": "https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec",
+  "file": "output/thiepbyhan-ngocmy/public/index.html",
+  "luc": "14:50:34 25/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
+=== 2026-12-25 15:41:58  thiepbyhan-ngocmy ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 3:42:23 PM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t @6
+Đã ghi D:\Thiepbyhan\Version-A13\sheets\thiepbyhan-ngocmy/log.json
+Open https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-ngocmy/public/index.html
+Ngày: Thứ Sáu, 01/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-ngocmy
+
+{
+  "name": "thiepbyhan-ngocmy",
+  "web": "https://thiepbyhan-ngocmy.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1OlcxNiLT-z0fyOXs-X38bfghgCDy7gQ8rVk5neBfoeg/edit",
+  "script": "https://script.google.com/d/19__doN5xOTMECstRee-GLFyCL3HRw24Ab6ayVEA92xO__duCVgvVkwnS/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzBaQpTGWqVn8g4bdPZtAZFCKs1RWSoaXPA8p7rsZEbklO5XKlK0fYluzaT2kmZZI9t/exec",
+  "file": "output/thiepbyhan-ngocmy/public/index.html",
+  "luc": "15:42:47 25/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

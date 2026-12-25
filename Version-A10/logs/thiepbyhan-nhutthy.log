@@ -1,0 +1,34 @@
+=== 2026-12-25 00:34:32  thiepbyhan-nhutthy ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 12:36:02 AM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbwV5f2g2NeZ8sK2g1v0LoNYxksexagCzYg3Vr1TVlCek3_y2ZnNU6i0A-gU0Bi_q7-I @3
+Đã ghi D:\Thiepbyhan\Version-A10\sheets\thiepbyhan-nhutthy/log.json
+Open https://script.google.com/d/1cwhHCMs1d3_a23Y4vNxsdHxLWA9N9Arsp4pfWqek9zR4-0HXxuDqsqXT/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbwV5f2g2NeZ8sK2g1v0LoNYxksexagCzYg3Vr1TVlCek3_y2ZnNU6i0A-gU0Bi_q7-I/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã thêm nhạc: khach/thiepbyhan-nhutthy/nhac.mp3
+Đã tạo output/thiepbyhan-nhutthy/public/index.html
+Ngày: Chủ Nhật, 27/12/2026
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-nhutthy
+
+{
+  "name": "thiepbyhan-nhutthy",
+  "web": "https://thiepbyhan-nhutthy.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1SgqBu--ljzQ7_LpHo5g1uRZdQv0zC-lORUib3TWLqM4/edit",
+  "script": "https://script.google.com/d/1cwhHCMs1d3_a23Y4vNxsdHxLWA9N9Arsp4pfWqek9zR4-0HXxuDqsqXT/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbwV5f2g2NeZ8sK2g1v0LoNYxksexagCzYg3Vr1TVlCek3_y2ZnNU6i0A-gU0Bi_q7-I/exec",
+  "file": "output/thiepbyhan-nhutthy/public/index.html",
+  "luc": "00:36:14 25/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

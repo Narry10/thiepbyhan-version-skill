@@ -103,3 +103,36 @@ Deploy: sh ../deploy-cf.sh output/thiepbyhan-lytra
 }
 
 Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
+=== 2026-12-25 16:11:54  thiepbyhan-lytra ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Pushed 2 files at 4:12:16 PM.
+└─ appsscript.json
+└─ Code.gs
+Deployed AKfycbydXa5GZ68iAh94kIKBLGlRACBvTjxn__AhlvzJCHiLYAx7qc9blpOqu9lseX0AL0GXqA @4
+Đã ghi D:\Thiepbyhan\Version-A11\sheets\thiepbyhan-lytra/log.json
+Open https://script.google.com/d/10ioy5uIjY5Ae9PM1dG8m2QAXyArwNYis6b9oaVf67t_hNuGb49QgFbXk/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbydXa5GZ68iAh94kIKBLGlRACBvTjxn__AhlvzJCHiLYAx7qc9blpOqu9lseX0AL0GXqA/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã tạo output/thiepbyhan-lytra/public/index.html
+Ngày: Thứ Bảy, 16/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-lytra
+
+{
+  "name": "thiepbyhan-lytra",
+  "web": "https://thiepbyhan-lytra.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1qT8wxqGr7UZnQ9eq-JwK1Rd3L5qkwi0o5XNVr-6Au34/edit",
+  "script": "https://script.google.com/d/10ioy5uIjY5Ae9PM1dG8m2QAXyArwNYis6b9oaVf67t_hNuGb49QgFbXk/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbydXa5GZ68iAh94kIKBLGlRACBvTjxn__AhlvzJCHiLYAx7qc9blpOqu9lseX0AL0GXqA/exec",
+  "file": "output/thiepbyhan-lytra/public/index.html",
+  "luc": "16:12:33 25/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).

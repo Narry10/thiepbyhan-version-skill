@@ -1,0 +1,38 @@
+=== 2026-12-25 00:58:00  thiepbyhan-thuha ===
+[1/4] Kiểm tra config
+[2/4] Firebase: bỏ qua (dùng Cloudflare Pages)
+[3/4] Google Sheet
+Tạo Google Sheet thiepbyhan-thuha ...
+Created new document: https://drive.google.com/open?id=1RX-faE65DLlvDwmJ6C6RhN7ziB6oJiU8fcBqc87w6ns
+Created new script: https://script.google.com/d/1-TTgPaSG7oLbEgmXGi-hDMUl1FUx6-fA01_YD52xWAjGQC0CLPewUuc5/edit
+└─ appsscript.json
+Cloned one file..
+Pushed 2 files at 12:58:27 AM.
+└─ appsscript.json
+└─ Code.gs
+Đã ghi D:\Thiepbyhan\Version-A10\sheets\thiepbyhan-thuha/log.json
+Open https://script.google.com/d/1-TTgPaSG7oLbEgmXGi-hDMUl1FUx6-fA01_YD52xWAjGQC0CLPewUuc5/edit in your browser to continue.
+
+SHEET_URL: https://script.google.com/macros/s/AKfycbzL2lSrBvKXWIlGX89K90GtoNBcnjS3Jmrugs5WiJD7Zh24tn4qAxER84w96PIEzmjPLQ/exec
+
+Sheet MỚI thì làm thêm 1 bước trong trang script vừa mở:
+  chọn hàm "setup" > Run > cho phép quyền.
+Bước này cấp quyền cho Web App và chuyển Sheet vào thư mục Drive.
+[4/4] Build thiệp
+Đã thêm nhạc: basemusic.mp3
+Đã tạo output/thiepbyhan-thuha/public/index.html
+Ngày: Thứ Bảy, 09/01/2027
+Deploy: sh ../deploy-cf.sh output/thiepbyhan-thuha
+
+{
+  "name": "thiepbyhan-thuha",
+  "web": "https://thiepbyhan-thuha.pages.dev",
+  "daDeploy": false,
+  "sheet": "https://docs.google.com/spreadsheets/d/1RX-faE65DLlvDwmJ6C6RhN7ziB6oJiU8fcBqc87w6ns/edit",
+  "script": "https://script.google.com/d/1-TTgPaSG7oLbEgmXGi-hDMUl1FUx6-fA01_YD52xWAjGQC0CLPewUuc5/edit",
+  "SHEET_URL": "https://script.google.com/macros/s/AKfycbzL2lSrBvKXWIlGX89K90GtoNBcnjS3Jmrugs5WiJD7Zh24tn4qAxER84w96PIEzmjPLQ/exec",
+  "file": "output/thiepbyhan-thuha/public/index.html",
+  "luc": "00:58:36 25/12/2026"
+}
+
+Sheet MỚI: mở link script, chọn hàm setup > Run > Allow (1 lần).
